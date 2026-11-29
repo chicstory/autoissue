@@ -760,6 +760,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLTdqdV9BMU12NWtaZmdyT0VOYWtiM2lmcXdtdzFKNGpnNHBxbEhKa0lUc05zWmZLZUJtTVg4RkdhTUZFY0pOMW9JVmNuM2FRSFMxVzEySWhaWjFBZkgybU92SnBOcjdvUC00eHZ1bGtsRE9YRVRvXzNNdDN5Wkp6aWpibnp6M3Rw?oc=5"
   },
   {
+    "id": "kr-788642",
+    "date": "2026-11-21",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "혼다·토요타, 타카타 에어백 160만대 리콜…흡습제 부품서도 열화 징후 - 초이스스탁US",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "혼다·토요타, 타카타 에어백 160만대 리콜…흡습제 부품서도 열화 징후 - 초이스스탁US 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04SUQ0Z05YMGlPa19TVXFsVHhqSHNpdG5pSVdNNTVBMEVLengwNXlqRENlc0M3OThwbWkyTXVGM1hCTW9sWE1ndjdUbEc2NWFSbjVaakowRXpKYzFSSTdGQUo4VWZlMms?oc=5"
+  },
+  {
     "id": "cargokr-re-6443",
     "date": "2026-11-20",
     "brand_id": "vw_audi",
@@ -1435,6 +1462,60 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUnNmVUNHZjMyWm9JLWM5MFhDdmhYSFVwNG5TUU0tNmFaOVFSeTRqekVaZUxrU1hlbXVGWjdhTi0yaWJ4QU9obUdpMXNreERpdWF2VDJxdEotWHRydTBQeFowZW5RSjg3UWlONjBzTm5Xcm1POUUyNXJzVEgwUmlGTGtjMUdybkZGQUZuUXJCcU1HbUpZUm1BeXlMeW11aFlXNkJkSnc1cWNkUFVZVGNJZ2gtdkh1ODc0aGE5cDFMa2hCc0x1WGgzYV81NEFsbWExTm96eThROWdmN19qeVFxdEpiT0Q0all6R3BVMFpwOFljX2lLZEJGSHVBbVMzZGRmYTJwaVBFT1Q5eUhRVUZIYnA0RkhfOUxyU2w1eTBpWG85N2Rnb2N3d1pMQ1hDdV80X0t3TXpZckQ?oc=5"
+  },
+  {
+    "id": "kr-350575",
+    "date": "2026-11-16",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "BMW·테슬라·BYD 등 20개 넘는 車 브랜드 사칭⋯가짜 리콜 문자에 금전 피해까지 - 엠투데이",
+    "vehicles": [
+      "BMW"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "BMW·테슬라·BYD 등 20개 넘는 車 브랜드 사칭⋯가짜 리콜 문자에 금전 피해까지 - 엠투데이 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmRU9lVjNNNkVjdWdtRnFsazhDLUJ5eTlRekNLbTJoNWIxV3U4NDhaRjFUeTE2MktiRGFzVE1SeFBwdElnWDd6WWs2Nzh5LVVqeUxlcGoySGtsRVJaMERKdGl0UFkzOWNzdWY2azQwYw?oc=5"
+  },
+  {
+    "id": "kr-468075",
+    "date": "2026-11-16",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "newcar",
+    "category_label": "🚗 신차·출시",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "코나·스포티지 확 바뀐다…현대차·기아, 내년 주력 모델 신차 '러시' - 머니투데이 - 머니투데이",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "코나·스포티지 확 바뀐다…현대차·기아, 내년 주력 모델 신차 '러시' - 머니투데이 - 머니투데이 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YLVBaT1dRTEN6T3pOYXY5UGpTR3Q5SFZrOVhBZHlfM2IwRkk1TnlEaTd1NmhrdUwxdGZXdFJNcXU5czRQQWlFcG5BSzNNdlJyaHcwOURVNWhZdVo3RFFQUVdIRWxSZk9LLUZfci1TX0NRR0o0cEM2ckN30gF_QVVfeXFMUE9UUzYyb0RtdjhxZmQ4dzZZeGxCZ3pwQ2J0clQ5Y1AxZDBTR292d1lzXzZFQUpBLVBWdk41bEJSd3VJSVdRWDF5ZTJLalI1NnRpcHJmdFRBcC1SazkycW5pWlNYc3I5cTVIaHpqTXFzNE5LdmxvRjNnZk5oeVpqbw?oc=5"
   },
   {
     "id": "nhtsa-505447",
