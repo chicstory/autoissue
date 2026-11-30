@@ -1,5 +1,113 @@
 [
   {
+    "id": "cargokr-re-6551",
+    "date": "2026-11-30",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[기아] 스포티지 - 저압연료라인 어셈블리 관련 리콜 중대리콜(화재위험)",
+    "vehicles": [
+      "스포티지"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: 스포티지 | 주요 조치: 저압연료라인 어셈블리 관련 리콜 중대리콜(화재위험)",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "저압연료라인 어셈블리 관련 리콜 중대리콜(화재위험)",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
+    "id": "cargokr-re-6550",
+    "date": "2026-11-30",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[현대] 투싼 - 저압연료라인 어셈블리 관련 리콜 중대리콜(화재위험)",
+    "vehicles": [
+      "투싼"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: 투싼 | 주요 조치: 저압연료라인 어셈블리 관련 리콜 중대리콜(화재위험)",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "저압연료라인 어셈블리 관련 리콜 중대리콜(화재위험)",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
+    "id": "nhtsa-521546",
+    "date": "2026-11-29",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Hyundai Recalls 94,000 Genesis Models Over Power Seat Fire Risk - Motor1.com",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WUnNrZFh5RXNqRjNTU1ZRZlI2UEFJZF9zbG9OSGlIREZvaGYxSnNQZjczUE9uSTdDSU9vNUlGUkk1RG9KeHRoamRCbllPaHVWXzVEUFRPMTRIVDd5aWZfZnJXRDNrbGNaZTFCSGYwZmRuRzYyRVdCQQ?oc=5"
+  },
+  {
+    "id": "nhtsa-454352",
+    "date": "2026-11-29",
+    "brand_id": "rivian",
+    "brand_name": "Rivian",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Rivian Recalls 1,619 Vehicles Over Incorrect Tire Pressure Labels - Autoblog",
+    "vehicles": [
+      "Rivian"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd3JxV0xGejVkSGp0RmVVTnF0VEJTMnd4VmZVa0Y4WV9mY0doZTJiYzV5Uk1aUVhqQnVSdlpCYlFmc3ktYjM4TUdRRUZWbDBnMk05ejJwMFRkRjMwUm1rMGRDdlJGZWptS0VlSks0U1ZSQmtrNzlMeF9xQ0ZlZ3Q4ajdJRThLMmNuZTBDaUxYRVBiX09MNmxXeVB3?oc=5"
+  },
+  {
     "id": "cargokr-re-6444",
     "date": "2026-11-27",
     "brand_id": "gm_chevy",
@@ -949,6 +1057,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU0M1NWl1bHBzaHcweEdvVkZtM3ZuLUVobExCeDdlNVNGTkZienI0STdBOTJ4RDRsanh3UGl6d25BUWZ3Ym80bUdhQkE2dUk4VjgzdnllVDdMV2ZCTnBSTks3S0luVnBVOVpsbEJhRXV2SnNxVVVvOHl6bEZWM0hkSVBRREN1Tzc0M1Z6a053ZEhrUmxlNXRRVFZJMHBrZ0plOHZvQnVfbDF5RnRrRmo1Wl96SDVOeThIaEx6eGRIY2QwQnVzY2E5TmVha01vRlExMnI0MG1mUzJnNVFQVDU4YzVB?oc=5"
   },
   {
+    "id": "nhtsa-286081",
+    "date": "2026-11-20",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Weekly Recalls: Acura, BMW *PARK OUTSIDE - FIRE RISK*, Ford (2), Toyota *TAKATA AIR BAGS* - Car Pro Show",
+    "vehicles": [
+      "BMW"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3dmdnE4X0duWTBFbEp2ZXN2QmFxUkFIc1Rsal94MUVXazRXZndQYzZ4SjVNZFhQSFpuNktqYkxZdEJwZ3UzUTMzVDhSUjJfeDFlVnctZG5tci1ZWkhaMC1BUWUyaC1uZHlzVEFpWnk3OV9zeVFWbTdFaHJPLXpvWFdGc2xpNUpZX3paNk5TQTZVVWJPc0xPbDIxeW1RVzJwRk1ueEVmX2vSAbgBQVVfeXFMTTBxRC1QY0NLdUFpTDhDcDhwMHJZY0NNcEZfWk1jMUNWcVdrSnZPS3Rfa3lfZl9yZnFQODYxclJ1T3l6OEFOWjZudDhZNkFmdXQxVXJsTHVNVGNadlVBOGxIaDNCV05hb3RKLWc0ZndEUkFIa21jclNQNS1HRGN0eDdhQy1NNnA0NlB5NlNtN3VPRDlFQmdFZFVUY3pvdnBmRVd5ektkUEZSUFJtS2RhY1ZuXzJTbHpwMA?oc=5"
+  },
+  {
     "id": "cargokr-se-4884",
     "date": "2026-11-19",
     "brand_id": "hyundai_kia",
@@ -1001,6 +1136,33 @@
     },
     "source_name": "국내 주요 언론 & 국토교통부 보도",
     "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44X3U2N1JQVG9wZDl0YklEQl93WEl3Q2R5VWZqTGFWRlNFMTJ6OWpQN2dLZjFtaGsxT3lxQXlTdWRLajJncDlFY1ZINExiNDc4QW5rSA?oc=5"
+  },
+  {
+    "id": "kr-823757",
+    "date": "2026-11-19",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "현대 아반떼 4대 리콜…전방 스트럿 체결 불량으로 조향 상실·충돌 위험 - 씨원뉴스",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "섀시·제동·조향 계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "현대 아반떼 4대 리콜…전방 스트럿 체결 불량으로 조향 상실·충돌 위험 - 씨원뉴스 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJaTU3cGZraWItc2drMmxZdmpWMm96WlhISnNTX0xpTFZOSEtDXzA4cjYwcnczdEFrRnNRQ2NOZ2RCMndWZF9xdlJEc3lTQlBTVm9nT2Fhak1yM1RMUHZ4VWp4NzhBeW8?oc=5"
   },
   {
     "id": "kr-5770",
@@ -1165,6 +1327,33 @@
     },
     "source_name": "국내 주요 언론 & 국토교통부 보도",
     "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XQ1dMYmVTWmlwZEhpbDE4bUdxUkpaeTJaZzdsQ1hIVy1Qb1Y1d2RBRWZtczl1NlVxRVBzazBnRm4wX0xSNHZBRkpHdDljYkVkLXRwRFZOeUtPckxONkE3dHlYMms0QUV0VDFMZVI2X0nSAW5BVV95cUxOU3pSanVORl91MTI3OWpNUGt2SDRpTnB0ZXU3WDFTRVBtYzBpNHVOUDAwS2RQUU53ZWN2NTRVZm5ZMlh5MnpvQ25YclRPdWU5NmYzTXF6SkdHV2ZJa2k0cEJwUmFjeHZ3c2Rwb2RBQQ?oc=5"
+  },
+  {
+    "id": "kr-301762",
+    "date": "2026-11-17",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "주차 중에도 화재 위험, BMW 미국서 72만 대 리콜…실외 주차 권고 - 다나와 자동차",
+    "vehicles": [
+      "BMW"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "주차 중에도 화재 위험, BMW 미국서 72만 대 리콜…실외 주차 권고 - 다나와 자동차 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QR2EtZU14SHdLS0tuc19WWUZfeG1rbUpLZVdJWkdoS21ZNk1EeVRZT0pPejhnQXpQRm9zZXBmWTFILVNQNnotYkl6RUpaTHRwOHRPVjhqc2kzbWtEb3VURkgxM3pyNXh1SUE?oc=5"
   },
   {
     "id": "cargokr-re-6442",
@@ -2867,6 +3056,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmJldmVzWFdKZnUwamlPZ0IxZHlXbFpfdmNWRG8wSDZlV1hzOFRCUWlzTnVFVVlEVGEtRV9ubjdWbHdubTcxVmNOMEdLNlpOZS11N0UzenhkWkQ5NFFMTEZ5eEYxa0hvdzZZRkRxZF9ZQnNVRlNYZERFRU9hQzdFeWlhVDR5SDRXUVVFMzVsRks3MHM4ODdkdzVmbHhSUEJPUmN1Yk5odnc4enYyRFNkWDdsNA?oc=5"
+  },
+  {
+    "id": "kr-650533",
+    "date": "2026-11-04",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "포르쉐 911·GT3·GT4·스파이더 등 센터락 휠 리콜 확장…바퀴 빠질 위험 - 씨원뉴스",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "포르쉐 911·GT3·GT4·스파이더 등 센터락 휠 리콜 확장…바퀴 빠질 위험 - 씨원뉴스 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtX09GblJYOGVwcDZneVBCSjBRNWRLYzZyWktlNVhIVnFmSHpMMXV2MWZXVnRBM1VJVGI4ekdaUWVpaERvYm04UGZnNkRrX2VTUWhOZTR3aDdmX0pVakFUeV9xMEJVdVU?oc=5"
   },
   {
     "id": "kr-878179",
