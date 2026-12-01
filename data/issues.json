@@ -1,5 +1,248 @@
 [
   {
+    "id": "cargokr-re-6552",
+    "date": "2026-12-01",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[비엠더블유] R 18 등 5차종 - 후진 보조장치 제어 유닛 관련 리콜 중대리콜(화재위험)",
+    "vehicles": [
+      "R 18 등 5차종"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: R 18 등 5차종 | 주요 조치: 후진 보조장치 제어 유닛 관련 리콜 중대리콜(화재위험)",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "후진 보조장치 제어 유닛 관련 리콜 중대리콜(화재위험)",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
+    "id": "cargokr-se-4902",
+    "date": "2026-12-01",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[기아] ODYSSEY 등 2차종 - 스타터 모터 관련 무상수리",
+    "vehicles": [
+      "ODYSSEY 등 2차종"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: ODYSSEY 등 2차종 | 주요 조치: 스타터 모터 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "스타터 모터 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "cargokr-se-4901",
+    "date": "2026-12-01",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[현대] 엑시언트 - 리타더 레버 관련 무상수리",
+    "vehicles": [
+      "엑시언트"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: 엑시언트 | 주요 조치: 리타더 레버 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "리타더 레버 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "cargokr-se-4900",
+    "date": "2026-12-01",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[비엠더블유] BMW 330i 등 4차종 - 차량 진단 관련 컨트롤 유닛 소프트웨어 관련 무상수리",
+    "vehicles": [
+      "BMW 330i 등 4차종"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: BMW 330i 등 4차종 | 주요 조치: 차량 진단 관련 컨트롤 유닛 소프트웨어 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "차량 진단 관련 컨트롤 유닛 소프트웨어 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "cargokr-se-4899",
+    "date": "2026-12-01",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[비엠더블유] BMW 523d - V 벨트 관련 무상수리",
+    "vehicles": [
+      "BMW 523d"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: BMW 523d | 주요 조치: V 벨트 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "V 벨트 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "cargokr-se-4898",
+    "date": "2026-12-01",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[비엠더블유] BMW 740i xDrive 등 2차종 - 실린더 헤드 커버 고정부 관련 무상수리",
+    "vehicles": [
+      "BMW 740i xDrive 등 2차종"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: BMW 740i xDrive 등 2차종 | 주요 조치: 실린더 헤드 커버 고정부 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "실린더 헤드 커버 고정부 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "cargokr-se-4897",
+    "date": "2026-12-01",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[에프엘오토] Mondeo 등 2차종 - 엔진 타이밍 벨트 및 텐셔너 권장 교체 주기 관련 안내",
+    "vehicles": [
+      "Mondeo 등 2차종"
+    ],
+    "powertrain_tags": [
+      "엔진 및 연료 공급계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: Mondeo 등 2차종 | 주요 조치: 엔진 타이밍 벨트 및 텐셔너 권장 교체 주기 관련 안내",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "엔진 타이밍 벨트 및 텐셔너 권장 교체 주기 관련 안내",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "cargokr-se-4896",
+    "date": "2026-12-01",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[현대] 아이오닉6 등 3차종 - 차량제어장치시스템(VPC) 관련 무상수리",
+    "vehicles": [
+      "아이오닉6 등 3차종"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: 아이오닉6 등 3차종 | 주요 조치: 차량제어장치시스템(VPC) 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "차량제어장치시스템(VPC) 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "cargokr-se-4895",
+    "date": "2026-12-01",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[현대] 아이오닉6 등 4차종 - 무선충전 유닛(WPC) 관련 무상수리",
+    "vehicles": [
+      "아이오닉6 등 4차종"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: 아이오닉6 등 4차종 | 주요 조치: 무선충전 유닛(WPC) 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "무선충전 유닛(WPC) 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
     "id": "cargokr-re-6551",
     "date": "2026-11-30",
     "brand_id": "hyundai_kia",
@@ -52,6 +295,168 @@
     },
     "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
     "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
+    "id": "kr-552903",
+    "date": "2026-11-30",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "현대차 투싼·기아 스포티지, 연료호스 설계 불량…주행 중 시동꺼짐·화재위험 중대리콜 - 뉴스필드",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "현대차 투싼·기아 스포티지, 연료호스 설계 불량…주행 중 시동꺼짐·화재위험 중대리콜 - 뉴스필드 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNb3FScXdYTkFLdS1ONFdUSzRudGVfanh5S3RTb0QzcGViZEtPbDE3SDc2VDR2SkpQNk9OQWFZVzdocmYtM3EyeFZTRzh4MWpBQ3A5ZjFJZ2dWNk1hMzROejJyU3kwZ2ZLNEp5UlZPTmpkYmI1OXo5M3dBdnNDTlV2OFpWdWt5bnEweE5qMjdmZkprdUIzcUlYWENmaHJjVTN4LU5hcVpNWkVPSThzY01DVE9WX0kzVkNWVW53SU5aUkdnbFZZLXdFQ2N4ak9BRDJqY2lzWEtKLTZJOXZibWNTMEVWWjVKWE9KUkc4X2FtV0JCOVd2MHA5UEd5aU5LdGVoRDhqQjJNcGY4TEREUk80a2t3NkFsY09QYThyVE5YZzNNNlByOTRkV05GWHY2QQ?oc=5"
+  },
+  {
+    "id": "kr-520660",
+    "date": "2026-11-30",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "\"카니발부터 투싼·스포티지까지\" 현대차그룹 주요 5개 차종서 유사 결함 잇따라 - 오토헤럴드",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "\"카니발부터 투싼·스포티지까지\" 현대차그룹 주요 5개 차종서 유사 결함 잇따라 - 오토헤럴드 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uMzBXY1FTUkJDM254MW5aWmlGY2tDNFdMSjBWSzBoc1FYMXJDalFDRTlSMi1zUEkyN0R2bDlFWXJMaUtRdTNzaTM5NDFyT1RSMXp0QlQ0UTFCY2FjZ3pVeFI0bVBVSzk2LW82bjlR?oc=5"
+  },
+  {
+    "id": "nhtsa-913549",
+    "date": "2026-11-30",
+    "brand_id": "rivian",
+    "brand_name": "Rivian",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Rivian Recalls 1,619 Electric SUVs and Trucks Over Wrong Tire Labels - Yahoo Autos",
+    "vehicles": [
+      "Rivian"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWRCand2WGlMRzFud1lwSEVKT1dBS1A0eElBS1R1bF9ILVk4RHA4ajE2YVdNRUsyVTlPQlVrOGhuQVpLdGx5Q2xTSGlrOUxEOFRFS1A2YnJiVnZfaUl1Q2ZyYU1LNXZwVEdqZk5OTnpFdnVyR241UnBZNmx2Sk9vWEdoc3ZKbEtGRWRELWZfNjFfTUZNcWtZSV8ya0I?oc=5"
+  },
+  {
+    "id": "nhtsa-356086",
+    "date": "2026-11-30",
+    "brand_id": "rivian",
+    "brand_name": "Rivian",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Rivian Recalls 1,619 R1S, R1T and R2 EVs Over Tire Label Issue - The EV Report",
+    "vehicles": [
+      "Rivian"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OUEI4ZmxxT1FrRlIzRXlSUXF3WW9NY2hYcDAtdUNUbEZHWkJvclF1UnVYX3QyTW1GV0dyUzltOGUyTXduTF9qTVo3VmxxTVk5S1p0TktVQU5qS2pCTDU0Sm93Y2FRbjktd2ZvNzZB?oc=5"
+  },
+  {
+    "id": "nhtsa-134736",
+    "date": "2026-11-30",
+    "brand_id": "rivian",
+    "brand_name": "Rivian",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Rivian Recalls Over 1,600 R1 and R2 EVs Over Incorrect Tire Placard Labels - Electric Vehicles",
+    "vehicles": [
+      "Rivian"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONjlic3VrNGdRYmZJMjNScFcxT3NVRlZoMGpxN3kyYnBJOUdRdi1VRnVYYWNVcTcwV05LQndTb1JjZEJlMjBBWDFBVjNZTTgwTjcyXzFWb3BiWmloNDNPbEZZX1dvX0ZxOGs4bHhvMFBKQnZobkdWMV9QTE1CQURUQ2xyekVTZDNYNDhxbE9YS1cxZWlZNS0zQXYweTkwTWQ3SnlvWWFSSWx4akF1bmJN?oc=5"
+  },
+  {
+    "id": "nhtsa-639512",
+    "date": "2026-11-30",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Rivian recalls 1,619 R1S, R1T and R2 EVs over incorrect tire labels - Drive Tesla Canada",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KOFZ5dlNhakFoNFNWOGlGeE1iaW04SG0xWENYdlFKS2dYTE1XMjZteGl5VVhUUE5ndFg5U3J4cXZreFo4OFlFM1JRcUJXa0NBbG1QcWhzN1BVa1RyZDVWQ2JYZkg5d1ZneXRzeUpBaUlZVG9pMEZxSw?oc=5"
   },
   {
     "id": "nhtsa-521546",
@@ -1165,6 +1570,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJaTU3cGZraWItc2drMmxZdmpWMm96WlhISnNTX0xpTFZOSEtDXzA4cjYwcnczdEFrRnNRQ2NOZ2RCMndWZF9xdlJEc3lTQlBTVm9nT2Fhak1yM1RMUHZ4VWp4NzhBeW8?oc=5"
   },
   {
+    "id": "nhtsa-322635",
+    "date": "2026-11-19",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Toyota to recall over 314,000 US vehicles over Takata air bag rupture risk, NHTSA says, Money News - AsiaOne.com",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnZyV2U0OVFmTjR3SktDcFJpbUhtM0tXM2R6SW43aUJYbVMwS3VQc3h6TzJYYUNpeTZFSnJrUzFpdDVqaW9SWGkzc3dicTM5QXdyN0hJZlUwaktWMDBrVnhlUUE4SkNzVXFYQmNBWjZGMDl5LThPR1Iyd0dudm1FSWxUOGJnU24ycnV6TzhKYWJ3Tmd4SjA4WlZpNFg1QXRoRzRCYm9VSVVUeHloQ0s2WA?oc=5"
+  },
+  {
     "id": "kr-5770",
     "date": "2026-11-18",
     "brand_id": "hyundai_kia",
@@ -2137,6 +2569,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkQtWmxmcTVybmoyX3JyY0t4Ujc0bnpJQ1Jzd3pISjhVc3ZBVE1wbkFwemh1OFJmMkt1dDZoeml0Sm5zMVltU0Q0ZU41MUE2ZEVOM2h6UnZkQXZCZGNwLWtPNE9hOVk3OTkzYTZtRmhzcGhzRlJ3ZzBtdGpmelRrUXc3QWF3VndqSHBoRV9RQ3dsekg4SU5sRzhYcWsyNmNwOFdPelRoNVlwWUgxbEhNcw?oc=5"
+  },
+  {
+    "id": "nhtsa-931369",
+    "date": "2026-11-12",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Honda recalls 635,000 vehicles over loss of power steering defect - Driving",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSE9ZNE83dHRQVmJKTWhXVjZXVUxqMmhyUHVrT2ZRSkkzNkF4U0dBVHQtM0hyR29pTER2dEVUV3hTaWdkNTRORVl5RXZpZDlhS18wZUwtN0pYNVRJVHJYVnJGTk0yWmc2ZlJlLWV5OWl1SXhvNXRGamRCQTFlLWRvNzk0ZGhRdGZ4VVdyT3B4eFBpNHlwMjRXY2ZlQzk2YjhRdS1YSUV1ZnRCS2NCRU52WGxyWjdZaUt6aURj?oc=5"
   },
   {
     "id": "cargokr-re-6447",
