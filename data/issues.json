@@ -108,6 +108,33 @@
     "source_url": "https://www.car.go.kr/ri/stat/list.do"
   },
   {
+    "id": "cargokr-se-4908",
+    "date": "2026-12-04",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[람보르기니] Temerario - 변속제어장치(TCU) 관련 무상수리",
+    "vehicles": [
+      "Temerario"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: Temerario | 주요 조치: 변속제어장치(TCU) 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "변속제어장치(TCU) 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
     "id": "cargokr-se-4907",
     "date": "2026-12-03",
     "brand_id": "hyundai_kia",
@@ -1868,6 +1895,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rYUNtZ0JhSU1tc0ZYOTRrVGFpeGpLRU84TTlCRktpLWpkc0xCaVFKRWR0RWJJdERObDB6TnZfUm8yQzdlOVpPOHpQZmFYMUZNYnfSAVNBVV95cUxPUWMycm9nY2hRblRocjdETWRRVnZLbXNOQ2ViMHZPMkYybkM2UHZQMFc3Y0Q0cVRWcEhZZXFkMVlYUUJRUlNTWmEtSEZaUjhkTURoOA?oc=5"
   },
   {
+    "id": "nhtsa-19477",
+    "date": "2026-11-22",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Toyota Is Recalling 314,029 Cars Over Takata Airbags With Zero Reported Ruptures. 232,174 Are Corollas Built Before 2008 - Yahoo Autos",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLTltYUpLMWdfR2hDSkpROHk0VUswSDdYNkduRE9yU0pKbHUxMVFaaDdLNTkwemt6LUJzdy0xY3d6d0tXQWppWi1tR0FVNnZSSUJmQUhOYTZtcHV1a2hKME1qbVUtSU9iWWxiYTVXLTQzb3U0V0pIRFhra2Nvd21QRnJiaVktTGpHV0gzUHRjbVVvSHUxTHg1b2dsRlY?oc=5"
+  },
+  {
     "id": "nhtsa-23158",
     "date": "2026-11-21",
     "brand_id": "mercedes",
@@ -2229,6 +2283,33 @@
     "origin": "global_nhtsa",
     "origin_label": "해외 선제 공고 (NHTSA 🌐)",
     "title": "[해외 선제공고] Weekly Recalls: Acura, BMW *PARK OUTSIDE - FIRE RISK*, Ford (2), Toyota *TAKATA AIR BAGS* - Car Pro Show",
+    "vehicles": [
+      "BMW"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3dmdnE4X0duWTBFbEp2ZXN2QmFxUkFIc1Rsal94MUVXazRXZndQYzZ4SjVNZFhQSFpuNktqYkxZdEJwZ3UzUTMzVDhSUjJfeDFlVnctZG5tci1ZWkhaMC1BUWUyaC1uZHlzVEFpWnk3OV9zeVFWbTdFaHJPLXpvWFdGc2xpNUpZX3paNk5TQTZVVWJPc0xPbDIxeW1RVzJwRk1ueEVmX2vSAbgBQVVfeXFMTTBxRC1QY0NLdUFpTDhDcDhwMHJZY0NNcEZfWk1jMUNWcVdrSnZPS3Rfa3lfZl9yZnFQODYxclJ1T3l6OEFOWjZudDhZNkFmdXQxVXJsTHVNVGNadlVBOGxIaDNCV05hb3RKLWc0ZndEUkFIa21jclNQNS1HRGN0eDdhQy1NNnA0NlB5NlNtN3VPRDlFQmdFZFVUY3pvdnBmRVd5ektkUEZSUFJtS2RhY1ZuXzJTbHpwMA?oc=5"
+  },
+  {
+    "id": "nhtsa-269551",
+    "date": "2026-11-20",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Weekly Recalls: Acura, BMW *PARK OUTSIDE - FIRE RISK*, Ford (2), Toyota *TAKATA AIR BAGS* - CarProUSA.com.",
     "vehicles": [
       "BMW"
     ],
