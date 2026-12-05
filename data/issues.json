@@ -135,6 +135,114 @@
     "source_url": "https://www.car.go.kr/ri/grts/list.do"
   },
   {
+    "id": "kr-443689",
+    "date": "2026-12-04",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "industry",
+    "category_label": "📰 업계·테크 이슈",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "현대·기아 등 5개 사, 18개 차종 94,584대 자발적 시정조치 - 교통뉴스",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "현대·기아 등 5개 사, 18개 차종 94,584대 자발적 시정조치 - 교통뉴스 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13d0ZRdGh1STFfSmdzdnY5UGJPQ2NXWmNqd3BSYV92QjRCSTA3bF94Y2FTTWlVTVl3dVNaT25nNDJSaGt2LXptdGF6a2RhSHJiRWZPUE5EOHQxeVFaN3FmaHc2RHZlS1dqRGdPUA?oc=5"
+  },
+  {
+    "id": "nhtsa-49246",
+    "date": "2026-12-04",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Weekly Recalls: Ford *NHTSA Consumer Alert*, Porsche, Rivian - CarProUSA.com.",
+    "vehicles": [
+      "포드"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkRDeEdfVWVWX2ZzMy1OenQ3ZjdOcEZJWWVUTTE1QVNFd05OY2JSd1pkV0FuVkVrc3pzNjVlRG5LRGk0U1kzWVk0dDJQYzhIYTV3VmU5bzZvOUI5ZWlodlpLOEVhNk5oTzBvbXRUeUFpZy1TcHFrQ2RBUXE4MGsya25tMXN1eVRNVzhB0gGbAUFVX3lxTFBqSFhtLVpPaTNhYVdnNVU2N1JWMXNQeGFQc1lVeHpMd3cxeW9KZTJrQVVTc283VW5JQ2dKZ25CVTdrV2tTTmlBb0kyeVRYYks5LVdlRDlicUVvVFQ4WFI5LUNRZXY4QTBiQW1JTndUYkQ1Z0xuSDM5eWhiaHk5TkxwN2tGNnoxd29uT0pVb2gzV015SGRLb3BURXNr?oc=5"
+  },
+  {
+    "id": "nhtsa-450146",
+    "date": "2026-12-04",
+    "brand_id": "rivian",
+    "brand_name": "Rivian",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Rivian Recalls R1S and R1T Models For Unlatching Doors and Frunk - Autoguide.com",
+    "vehicles": [
+      "Rivian"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXBUUWl0NkxQLUd6ZnlRZHU5YWc4c010NTJRMEtmbVFPNjZ6WlBfbVFZbzA3aHpjWlR0TG8wRVVvSzBjWXRDenZNYnBpYUItY2JwLWNxY0V0QlZHaGdVZE9sWU1NblBtYV8yNnloWk8yM0VwYXpielZBSzVnZkw3dTdmeEhNVWtqc0NyN3BEeWN3eklpWURUak1kU0FGbm83SWJ4aVgzSnZSNGlLcDBaTG1WV2xDbnM?oc=5"
+  },
+  {
+    "id": "nhtsa-695688",
+    "date": "2026-12-04",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "industry",
+    "category_label": "📰 업계·테크 이슈",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Feds Investigate Possible Brake Defect in Over 260,000 Jeep Grand Cherokees - Yahoo Autos",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2ctQ1ZMcG4xeFdGLUxCbGlMaUpzYjZSZmlNQVRLb1NUVHFlaFVXR3p6RTd0RHJoU1NBelR2MERlR19oejJ5RnFKRUhwa0lMOVZBbVVMN2U0emp2TVZRNy1DemowWlJrdVd2T3B1RkFWQ1pWendGQzZTaDJHcEZIankwMUlCN1g0MFRpWXRMNEtuUlFxWkhMdkpaQ3FxaVNEdXA0SzVHeFk?oc=5"
+  },
+  {
     "id": "cargokr-se-4907",
     "date": "2026-12-03",
     "brand_id": "hyundai_kia",
@@ -2328,6 +2436,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3dmdnE4X0duWTBFbEp2ZXN2QmFxUkFIc1Rsal94MUVXazRXZndQYzZ4SjVNZFhQSFpuNktqYkxZdEJwZ3UzUTMzVDhSUjJfeDFlVnctZG5tci1ZWkhaMC1BUWUyaC1uZHlzVEFpWnk3OV9zeVFWbTdFaHJPLXpvWFdGc2xpNUpZX3paNk5TQTZVVWJPc0xPbDIxeW1RVzJwRk1ueEVmX2vSAbgBQVVfeXFMTTBxRC1QY0NLdUFpTDhDcDhwMHJZY0NNcEZfWk1jMUNWcVdrSnZPS3Rfa3lfZl9yZnFQODYxclJ1T3l6OEFOWjZudDhZNkFmdXQxVXJsTHVNVGNadlVBOGxIaDNCV05hb3RKLWc0ZndEUkFIa21jclNQNS1HRGN0eDdhQy1NNnA0NlB5NlNtN3VPRDlFQmdFZFVUY3pvdnBmRVd5ektkUEZSUFJtS2RhY1ZuXzJTbHpwMA?oc=5"
   },
   {
+    "id": "nhtsa-493994",
+    "date": "2026-11-20",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Toyota recall covers 314,029 U.S. vehicles over Takata airbag risk - finchannel",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNckh4WlExMEFMX3hPSzZCdVRPOWtwRlI1TGYwVGFSMHdEV1c2NTFkLWVrS0ZfWi14NmdrM3EwMHZHMlJHUC1zQlNjMjBLZGFXLVRZU0tWSkJPOWowakNUeEhrZURHOW5tVGxVbk1mNU9XQzBmUm5PbGxsTk1fejJ5RExGd3pZaVNWZURhbmtkdndCb3BMMEctZE1qejJuSnNiQVBNSGo2MEl0VUFTOEhaZXNWVm9iOXhKdExOdDBMMTN6aWRmWXpzSWlJNHhjWHFWUWc?oc=5"
+  },
+  {
     "id": "cargokr-se-4884",
     "date": "2026-11-19",
     "brand_id": "hyundai_kia",
@@ -2488,6 +2623,33 @@
     },
     "source_name": "국내 주요 언론 & 국토교통부 보도",
     "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaTU5TZkhNaTR5WUNEWGQ2OU5rSTJSZ0Vwd04za01fNVptdXdmRE5jT0xvdFNvemZuNElkeFBNUGhkMFRkb2Yzc09KZlNIbEdsRm1faTZYQzZ6QQ?oc=5"
+  },
+  {
+    "id": "kr-906957",
+    "date": "2026-11-18",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "industry",
+    "category_label": "📰 업계·테크 이슈",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "“새 차 샀는데 6개월간 못 탔다” 토요타 캠리 소송에 휘말려 - 더드라이브",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "구동계·동력전달계 (Drivetrain)"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "“새 차 샀는데 6개월간 못 탔다” 토요타 캠리 소송에 휘말려 - 더드라이브 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LbW56UjUxekRoR0ZKc05uOHprZkl0OGxxQUZPOHVmT3hGM0gzVXJFSHlxRFQ5WTNkQjE3WGZUQjJPdzFWRUpXSGgwR24xQlBJR295VEEwbzJYZ3FSZkMxQVViN3dUbmJlM2hFdjd0SGrSAWtBVV95cUxPT1pPQ0lJXzhnZ1NtNXdqdWI5UnJjV1hZRFM5b21XWS1sSkp4LWRpaExwZXExcGhoX0RoYmlBY3JCcjEzbDNMeHZQeDhhVEpIWTV5WGNGS1VSSEhXQWF0VVRtMG1ZSkJyN1FjNA?oc=5"
   },
   {
     "id": "cargokr-re-6449",
