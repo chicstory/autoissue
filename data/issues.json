@@ -54,6 +54,114 @@
     "source_url": "https://www.car.go.kr/ri/stat/list.do"
   },
   {
+    "id": "nhtsa-868366",
+    "date": "2026-12-05",
+    "brand_id": "mercedes",
+    "brand_name": "메르세데스-벤츠",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Mercedes Recalls 144,000 Cars For Blank Screens - Motor1.com",
+    "vehicles": [
+      "메르세데스-벤츠"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/mercedes_benz_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Mc0ExSHl2RFZEVURUU1hFYjRlWGJza0ZzVG4wQW9qajBoN1JwZ1d1ZXpFcm9GRkZfYVBjQ19ZVzZ3Smw5dktSNTd3aHR5Q0FhTXlzWmR5WE1QMDdsYnZLdHN4TzhFaDJRMDNJNGUxM1owSGs5NFJScGYwcw?oc=5"
+  },
+  {
+    "id": "nhtsa-482453",
+    "date": "2026-12-05",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5"
+  },
+  {
+    "id": "nhtsa-133603",
+    "date": "2026-12-05",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] NHTSA Rejects Petition to Recall 2.2 Million Teslas Over Sudden Acceleration Claims - BigGo Finance",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LUTgzVlRRamlseXBUcmkyX1hkT2x1bXU0Q2J1LVhJOU11cU9wN2xabFdMenNvSFlzUmJEXzFNSDBEUE1fN1BrWmpyMUFEekhhR1A1TXlJRk10dDJRWFVXMU5DeFFfcGxteDREelhyaTZ5a3hyQ1E?oc=5"
+  },
+  {
+    "id": "nhtsa-57024",
+    "date": "2026-12-05",
+    "brand_id": "rivian",
+    "brand_name": "Rivian",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Rivian R1 Gets Five NHTSA Stars, but 114 R1s Get a Door-Latch Recall - EVXL.co",
+    "vehicles": [
+      "Rivian"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT29PQjBvQVdIck1fTmdWMTdCZlYwWExfN2hfczVORTN4SUhoNFQ2ZkU2b3RXUURVNGtVd05RZm5JczFFcjY0M1lYa09DMHAtWjNZbExZZTdIRTNuYTlVX3RpMW9JRWxiRzB6blBrVXpSYVZwZ2xUOFFMRkVROUw2dFB4d2JkbmItZm5JT1poLWR5SDVn?oc=5"
+  },
+  {
     "id": "cargokr-re-6554",
     "date": "2026-12-04",
     "brand_id": "hyundai_kia",
@@ -3651,6 +3759,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSE9ZNE83dHRQVmJKTWhXVjZXVUxqMmhyUHVrT2ZRSkkzNkF4U0dBVHQtM0hyR29pTER2dEVUV3hTaWdkNTRORVl5RXZpZDlhS18wZUwtN0pYNVRJVHJYVnJGTk0yWmc2ZlJlLWV5OWl1SXhvNXRGamRCQTFlLWRvNzk0ZGhRdGZ4VVdyT3B4eFBpNHlwMjRXY2ZlQzk2YjhRdS1YSUV1ZnRCS2NCRU52WGxyWjdZaUt6aURj?oc=5"
+  },
+  {
+    "id": "nhtsa-704435",
+    "date": "2026-11-12",
+    "brand_id": "gm_chevy",
+    "brand_name": "GM · 쉐보레",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] GM Recalls 12K Express and Savana Vans for Steering Gear Assembly Issues - Pickup Truck +SUV Talk",
+    "vehicles": [
+      "GM"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/chevrolet_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVA5amQ1RF9BMWZrai1fUUgzcEdGWDN5Y0M1aWNNaV9Ec3R4dThVYVBXVzF1enowcUhuLTJNMlpxU0wyME5HRFREeHk5amFBdUY5UjBVNFR2cW9CNTFOSHEzcWl0SnRVRW5IZ3JKNGpsSVpybWRQWEtQU2RYdUd0WXBZVGVRMDJiWXNlNjJsV1pOWGtCWmxsTVFEVjh3aVdjVDdmUTZmUmc4cmNjOFE?oc=5"
   },
   {
     "id": "cargokr-re-6447",
