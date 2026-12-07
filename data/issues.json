@@ -54,6 +54,87 @@
     "source_url": "https://www.car.go.kr/ri/stat/list.do"
   },
   {
+    "id": "kr-840674",
+    "date": "2026-12-06",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "국토부, 현대차·기아·폭스바겐 등 18개 차종 리콜 - 이뉴스투데이",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "국토부, 현대차·기아·폭스바겐 등 18개 차종 리콜 - 이뉴스투데이 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HNFZxcEE3UFd1QThLc1pJWE16T0JhaUcxWnpfX0VsNm1oenc0SUE1cURDYlNHWkZOWXJwcllrLWI0UmdCWjMyTktzZks4SmxkWjNPYkhaWTNvLVRXSk1GUmJITVAwdmdfUGtHRGJmQnDSAXRBVV95cUxNMkNvTS11WVBNLTdPa0htUHdfT0xhTkVwSThUcTR2MUd0aDFZbFhsbjViWm5jZ282UmdOOUl6dkxtSnBjUl8wVTFZa3NBa295QnNvTHNTNTZ3XzlROGY5QVVYaFhkZVRQQ3JsNFhEUjQ3N1ZQSA?oc=5"
+  },
+  {
+    "id": "kr-910569",
+    "date": "2026-12-06",
+    "brand_id": "byd",
+    "brand_name": "BYD (비야디)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "GS글로벌, BYD 전기버스 673대 리콜…시동·구동 불능 및 주행 안정성 저하 우려 - 네이버 프리미엄콘텐츠",
+    "vehicles": [
+      "BYD"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "GS글로벌, BYD 전기버스 673대 리콜…시동·구동 불능 및 주행 안정성 저하 우려 - 네이버 프리미엄콘텐츠 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZU8wd3ZiMU8zeUFYTVJDdXRvd1dVeXVCVXRSUWN1ZWNGQWN4ZktrOTlaY3RJd180S0lvYjFrZUxkc2prVHJpOG9FbEpRcndPWTBnY0ZkT0hKbGx5ZWF3UTVNdG92X3VjMmdka0NLa3NRdmJBUWVZTks0YnBrVjNScWFFRzBldG1URFI0NFdmN184UQ?oc=5"
+  },
+  {
+    "id": "nhtsa-912303",
+    "date": "2026-12-06",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] NHTSA Rejects 2.2M Tesla Recall Petition: Why It Matters - shattered.io",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGs3UWc1OFFhWkVWZmFxLVVueEhTSGtMMUdiZERGZzV4Y3RwTlBIZkpHdnVOQkdzVkVsUHExNlRnNkZpaXZ1Y0NfTl9Na0JBeVh3NlB2TVR0a3VLVlpta01PVkNHSGtzMzJRQmxlczg0UmFmdlFHMXFZU29wZGhaLU5hUGhhSTJpN3FfM2NFWmh4a0wwZHc3OHFWaw?oc=5"
+  },
+  {
     "id": "nhtsa-868366",
     "date": "2026-12-05",
     "brand_id": "mercedes",
