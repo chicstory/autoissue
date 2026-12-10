@@ -1,5 +1,32 @@
 [
   {
+    "id": "cargokr-re-6563",
+    "date": "2027-01-28",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[토요타] 렉서스 IS250 등 3차종 - 조수석 에어백 인플레이터 관련 리콜",
+    "vehicles": [
+      "렉서스 IS250 등 3차종"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: 렉서스 IS250 등 3차종 | 주요 조치: 조수석 에어백 인플레이터 관련 리콜",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "조수석 에어백 인플레이터 관련 리콜",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
     "id": "cargokr-re-6560",
     "date": "2027-01-25",
     "brand_id": "tesla_others",
@@ -25,6 +52,195 @@
     },
     "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
     "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
+    "id": "cargokr-re-6566",
+    "date": "2026-12-10",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[제네시스] GV80 - 전방 어퍼암 - 전방 너클 관련 리콜",
+    "vehicles": [
+      "GV80"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: GV80 | 주요 조치: 전방 어퍼암 - 전방 너클 관련 리콜",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "전방 어퍼암 - 전방 너클 관련 리콜",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
+    "id": "cargokr-re-6565",
+    "date": "2026-12-10",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[에프엘오토] Explorer - 캠축 롤러 핑거 팔로워 관련 리콜",
+    "vehicles": [
+      "Explorer"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: Explorer | 주요 조치: 캠축 롤러 핑거 팔로워 관련 리콜",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "캠축 롤러 핑거 팔로워 관련 리콜",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
+    "id": "cargokr-re-6564",
+    "date": "2026-12-10",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[에프엘오토] Navigator - 2열 터치스크린으로 조작하는 1열 조수석 '쇼퍼 모드' 기능 관련 리콜",
+    "vehicles": [
+      "Navigator"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: Navigator | 주요 조치: 2열 터치스크린으로 조작하는 1열 조수석 '쇼퍼 모드' 기능 관련 리콜",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "2열 터치스크린으로 조작하는 1열 조수석 '쇼퍼 모드' 기능 관련 리콜",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
+    "id": "kr-577181",
+    "date": "2026-12-10",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "美서 후방카메라 41만대 두 번 리콜, 국내는 문제없나 … 볼보의 흔들리는 '안전신화' - 뉴데일리 경제",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "美서 후방카메라 41만대 두 번 리콜, 국내는 문제없나 … 볼보의 흔들리는 '안전신화' - 뉴데일리 경제 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeWUzcHBGTDF2VmJMWXE4d01JZno5M0J4UDNoNzJiX0I2cFN0SV9teFl4NjVoVkkwVElVVUxSS3pwMnIzSklZMS03VWNSZ0RRVUtHZjQ3UGRDZ0sxdDhJbVBJNmlsZUxSUlFrOGYxdXp2cjh2cVN1WmtTaElwcU91SdIBgAFBVV95cUxOeWUzcHBGTDF2VmJMWXE4d01JZno5M0J4UDNoNzJiX0I2cFN0SV9teFl4NjVoVkkwVElVVUxSS3pwMnIzSklZMS03VWNSZ0RRVUtHZjQ3UGRDZ0sxdDhJbVBJNmlsZUxSUlFrOGYxdXp2cjh2cVN1WmtTaElwcU91SQ?oc=5"
+  },
+  {
+    "id": "kr-570462",
+    "date": "2026-12-10",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "제네시스 GV80 '볼트 체결 불량' 리콜…10일부터 무상 수리 - 데일리머니",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "제네시스 GV80 '볼트 체결 불량' 리콜…10일부터 무상 수리 - 데일리머니 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwMXBOZnBvV0tjMnk4bTVMaWlWVFJqV3BVX1NWRjhyc2tZVFVpUVNKMkY2V3RtMkRNQjJJbEM5QjVwWldaUTg5VFp0VlI0ZW1UUXBZQ2hDbHhraEM5LUdhWUwybTZ5OUxza2lCWG82QTFUU193eGfSAXZBVV95cUxQMDFwTmZwb1dLYzJ5OG01TGlpVlRSaldwVV9TVkY4cnNrWVRVaVFTSjJGNld0bTJETUIySWxDOUI1cFpXWlE4OVRadFZSNGVtVFFwWUNoQ2x4a2hDOS1HYVlMMm02eTlMc2tpQlhvNkExVFNfd3hn?oc=5"
+  },
+  {
+    "id": "kr-763254",
+    "date": "2026-12-10",
+    "brand_id": "byd",
+    "brand_name": "BYD (비야디)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "[리콜] ㈜GS글로벌_BYD eBus7 - 상용차매거진",
+    "vehicles": [
+      "BYD"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "[리콜] ㈜GS글로벌_BYD eBus7 - 상용차매거진 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XeXo3bS1UZjFXeEMwVnE1dkVZZVlGclZzYlpDd3FPbU1RQmcxRmxHdW1QdWxaRzhmbTByNUdERG1URWtDWlQtaDVzdEN4bXl0MkIySFQ2dlA4eGtoMGMyYjA0LWdVSFk?oc=5"
+  },
+  {
+    "id": "kr-254699",
+    "date": "2026-12-10",
+    "brand_id": "byd",
+    "brand_name": "BYD (비야디)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "[리콜] ㈜GS글로벌_BYD eBus-12 - 상용차매거진",
+    "vehicles": [
+      "BYD"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "[리콜] ㈜GS글로벌_BYD eBus-12 - 상용차매거진 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Benp2bU1WVzdxTjZUOWxfejlRdmJTc2RTcUZHNk9NekgzNGowTlBldjB5eEt0M2d3MmMtQ0l3UEJoaGpnRU9RNDZIc0JiY2RLamJrZXlyelkwaEEzXzRwbjBGNEJGS28?oc=5"
   },
   {
     "id": "cargokr-re-6562",
@@ -1027,6 +1243,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHhuU0ZjSmpWenVKS25HdzVQR2tqQ2tZa1JSZENETXdwZjl5dV9TVzIweDRhalQ2dGxuYkhiXzVqek5UR1BSY0thakd0UVVnTC1VN2NNUGNfQlgwQ0FVcU9TWk1TOEw5QXRwaFZydjE3OG1SWk5JVmZZWDVwNHpCMVJHSnd0aWVsOUg2QzF4YTBCSHZp?oc=5"
   },
   {
+    "id": "kr-657392",
+    "date": "2026-12-03",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "현대차·기아 등 5개사 9만4584대 리콜…조향장치 결함 집중 - 딜사이트",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "섀시·제동·조향 계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "현대차·기아 등 5개사 9만4584대 리콜…조향장치 결함 집중 - 딜사이트 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QQ3hPOHRMRWdiTVlHYmNWUktQSnhfV1h6Zmt1aXk1dnEwZ2F4dkh0ejJ4VGQ4b0ZZZDFjUTRPLXhUejBwY1FfV1BFV0JaUG8?oc=5"
+  },
+  {
     "id": "cargokr-se-4905",
     "date": "2026-12-02",
     "brand_id": "hyundai_kia",
@@ -1458,6 +1701,60 @@
     },
     "source_name": "국내 주요 언론 & 국토교통부 보도",
     "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXowUUY3MVpmRUl4eC02ZExqdVdxSDgzWlk2RHFsTGZLcmR2ZU54cUROWndObF9MNlhZWWJtR08ydmt2UHU4MnpNQVdXNkZyaG93SjRLa1MzWUtJdmZrV3ZJdzRMejBJcXdqWERabWo1QTFoSkZoMWVXUVlPZmx6NTRGamQyUdIBmgFBVV95cUxOY1Y0SlZtX1NQSTF2MDg0RVh6S3NwZmpNNjI1eC1FakExOWI4eVNDVXY5R1pKckhGTm5hRW9FWkJhRXFjcF9MajI2ektHcURrajZhSW5XOS1LSVYtb2tmMTd0SDU3bzdHU2VtMjcyT1FPV3UwVDRmN1hPNmxIXzRhZjJydElXWGZvSVNlaExnX2RidDEyWUJJaHVR?oc=5"
+  },
+  {
+    "id": "nhtsa-369554",
+    "date": "2026-12-02",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Ford Bronco Sport and Escape SUVs Recalled to Fix Carbon Monoxide Poisoning Risk - Consumer Reports",
+    "vehicles": [
+      "포드"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON09uQm90Q2lWZ3FHX3A4bzM2dkZVbVBnZXpLOHRXUDE0QVVlbmVnMUNHLUhDVnBDbEF3RlRlb3JuZDFCSjdiV2ZxSWVwbFlTTWI1VnUwQ29Vc3FKdl9sQXNVVUkyQnJ5bFE2cU9QRjkzSENkMi1sODFVYXVMSkpOcVZ5YkUtNFJiVWYxbFEwLU5oLXRLOGF3cUJxWXo5Qm9kUWNXSVhQSGFKUGlLOVJHTEpwZV9yczJBN1A4Qko0Qnh0cDdNVkxTMg?oc=5"
+  },
+  {
+    "id": "nhtsa-178376",
+    "date": "2026-12-02",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Ford recalling more than 704,000 vehicles in US due to potential carbon monoxide leak in the cabin - AP News",
+    "vehicles": [
+      "포드"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZG56bXlTamJzSTBXVWdCZm9SRzQtYnpQdjh0MnBYdVh2NUtYdGZTN1V4Y0lyOURlRTNYVUUycmJ1aW9nTmtIcDM3TGxWM252X3Qwenl0NzA2ZGN4eUdTdW5KdUJHLVd0X0JzeHVTQWFDUHNOWndldzZQT0E5RVdGZnQwYXBkZGExYjg3Nm9TR1JkbHYxaXhZNmlMVUVXRWlNYVE?oc=5"
   },
   {
     "id": "cargokr-re-6552",
@@ -2514,6 +2811,33 @@
     },
     "source_name": "국내 주요 언론 & 국토교통부 보도",
     "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fbGpvcXJZZFFBZVlxQmV1WXBNTW9UakFja0VmZFJwT3NhRzFqMFZLUEdnNG1aSzRQX0U4UVVNb2MwY1FoUzdVbjhjNkhqUXdibUVPN1lZaG9mNTJ6ZG9z0gFfQVVfeXFMT19sam9xcllkUUFlWXFCZXVZcE1Nb1RqQWNrRWZkUnBPc2FHMWowVktQR2c0bVpLNFBfRThRVU1vYzBjUWhTN1VuOGM2SGpRd2JtRU83WVlob2Y1Mnpkb3M?oc=5"
+  },
+  {
+    "id": "nhtsa-446249",
+    "date": "2026-11-24",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] A Fleet Sent NHTSA 7 Complaints About Ram 1500 Classics Losing Stability Control. Now Stellantis Is Recalling 82,843 Trucks - Yahoo Autos",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTNULWtPMWdVM0FSc0FPS2g2dGtWQk4xT1p0TlRaRWZpRS00U1E2YlJ4MkVCOUdsNmJqaWFFZkNCU1Q2bU9fS1BxbDE1dFh2dE9QRERmOENWbTlDNEFZeGZZNXpTbkl6UUhNamxsbVlvaTdUd2QxZS1MOE41cExkbVl4NHdGUTZlMzJTSlFPSk01WXRNazBvYXA2MWk?oc=5"
   },
   {
     "id": "cargokr-re-6445",
