@@ -81,6 +81,33 @@
     "source_url": "https://www.car.go.kr/ri/stat/list.do"
   },
   {
+    "id": "nhtsa-826298",
+    "date": "2026-12-14",
+    "brand_id": "lucid",
+    "brand_name": "Lucid Motors",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Lucid Is Recalling Over 27,000 Air EVs Over Faulty Passenger Airbags - InsideEVs",
+    "vehicles": [
+      "Lucid"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJcFdXbHhfeDRIOVlKWGp3MG51b1NmZldCMkZlVkp0NUhVLXBHdFFTVjBUZVFNYnc2YUNlQlNnaHhYUExJTFFyTDZpLUhJR0lJTUxtVl9HMVNhRTN0NlljR1d5QVlvV051b1E?oc=5"
+  },
+  {
     "id": "nhtsa-721841",
     "date": "2026-12-13",
     "brand_id": "vw_audi",
@@ -160,6 +187,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU0VCeFc1aHUyTGNYRXNuX1NRSEl5bTJmTVM2UDU1V0JnWElxQ0pMaXFUcWhXZHl4RXItX3pEMVc5LWhyaDJRaE1fZlc3emFiNjZYUDRydXBUT2VCSzNuUkJNOUJlX2wtRDhNUk03aW1aTUVzN3NhMTBaLWExU0w1TTlxYWlmaFJCRVZscFVGbFBZYlFHTVE?oc=5"
+  },
+  {
+    "id": "nhtsa-734459",
+    "date": "2026-12-12",
+    "brand_id": "lucid",
+    "brand_name": "Lucid Motors",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Lucid Recalls More Than 27,800 U.S. Vehicles Over Potential Airbag Defect - NewsBreak: Local News & Alerts",
+    "vehicles": [
+      "Lucid"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcnhKU2dEenFzandwOXZrT0h1RUNpU3Q2b00zcFBHLXFRVEVIV3J1ZTN2M1BJN29JWTlTVkpWWklaR19MS1BmNmg4ektQRVNEUll5QnEyc0hrVm1GRmxZUDYzaU95WVRLU3FZbm9ucmE1c0pwV3hmLU94VEFRWmYxdTlVMnFhMXU1U3pBY01TR2QwZnBNZ1UtMTdxM0NEZWhOWGNYdnZRdjUzRE94TFNjQVJWV2wwYTFqYWI2OXFDRXRfcXhjTzFQLWRiWDE?oc=5"
   },
   {
     "id": "cargokr-se-4914",
@@ -403,6 +457,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaTlqZTBEbERhbjdZSmI0aHFjbmk3UTlMcWVhOEdERjdjeTM5VlkzekNTa01kcFFQa3p1ZUdOdGdKMVkzODhlUTNzM2FGTS11ZVNSc3ZIb3VnWElMV3drLXdmSnlxeWtIOUNFZVV4SjF2VHZlQmRJQXNVVlpLa2J3NDJrNzZtdEZXaHczUHAyZUIzMkl0NFBUc19TeG5XbHhNcXV6aGhWbHpXLW9sd29WUnZYQ2l5eEZTX25yYW0xRGo?oc=5"
+  },
+  {
+    "id": "nhtsa-714864",
+    "date": "2026-12-11",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Hyundai Sonata Recall Issued Due to Steering Problems with 2011 Vehicles - AboutLawsuits.com",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmR6djBISktxbGN0SWpPX3FSczFPVm5tc0w3bGlHaXpQWmlzUmduX25TSXRNVmtaZTYwNTBYSU0tZ1ZaY1FJazNlRVFod2xuRmxZck5abnZvOHpHN21xWE1EdW1xNFFTXzROU0lqaG0yNnBJVDQ4cXc1bjRFaElua3pFa1hHX2t2c3Z6elp6ZEtPUzJnWVE?oc=5"
   },
   {
     "id": "cargokr-re-6566",
@@ -1159,6 +1240,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUEMxM2VSY0tRMml6bGJwQlBFbDVMcDNhWGJ0QmNsWjNUN0tkTDRvZE1UcUlWOUhxMkdyYTdBdGZyV1pYVTdYMHBrcTZoUzZ0VUdzUm01SDJHNk1qNk4tN004azBUZ2pSZjYxUXNmZ2lVazMwSXpqOUUtVkN2bEs3aVJnQ3ZXNGwwU05WVUgweFo1a0dSdGwyNUV5X1V3eUE3WGJrMFNkTGZHZkpZMnludHVjVnlYQVQ5cU8xNVhKRGdZS2EtSDhoZmpPWGY5ZFNsaTZvZnFBNA?oc=5"
+  },
+  {
+    "id": "nhtsa-386441",
+    "date": "2026-12-07",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Ford Recalls 56K Explorer Cop Cars and Transit Vans over Cracked Connecting Rods - Car and Driver",
+    "vehicles": [
+      "포드"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmdja3Q4RWRGR24xckg4ek9Nb3JoTXBfMkNuMmhiT1BOYTdQWWk1dWVORnJheDhRaV9zdERUc3RPUXlnTnhrUUxkeDF4QUxBUVBKeDIzUlVKZDBsSnBIUm5mR3lwV2tJWkUtVUlVZ0owNE1uRWxmeWFONWVrdFFnLXRzQWl0MUMtS2VlUFgzWEE3cEVNeUI5OGZxSnkyNk5mQll1T2d6dTV4UjNWcElMQVdidzJaby1KaEE?oc=5"
   },
   {
     "id": "kr-840674",
@@ -4866,6 +4974,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMDNFZWMzdWp6UThkQ2hKS3ZfNllSMlJGZGJ4RjI3VEhmMWpqTl92RTg2TnhLdjdhNXQ0U1IxdW11RUtlR21SamFscWl3dUNpeWFCYmVIRXB0SzRQSW9oMVptVE95LWJKVU83MkhkQ2J2VmdsWW11T1hvcVF5WVc4d0xiNnctQVFqWWc3TG5XaTVXMlFMUmUxLWMydlp2Z1J2eXpRYzRXOEZwTHFyb1IxZlY0YkxEeEZJN3BINmhwVTN0WkxSNWVVMVJTUlpaV2lvQzZCM0FVWmowV0pY?oc=5"
+  },
+  {
+    "id": "kr-643395",
+    "date": "2026-11-16",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "newcar",
+    "category_label": "🚗 신차·출시",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "美서 하이브리드 SUV 키우는 현대차·기아…현지 생산·신차로 성장세 잇는다 - 아시아타임즈",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "美서 하이브리드 SUV 키우는 현대차·기아…현지 생산·신차로 성장세 잇는다 - 아시아타임즈 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tdTdJeTV1VzZJWERBQjM2S0VSNnBMXy1jS2FXVGtSU1FzQ1JyMFpfTWNTZExSOFFXZm0xUDVidUxQY21ONV81VDlhWE8xdVl1azYzX1NCX2Jsb1lJNVE?oc=5"
   },
   {
     "id": "nhtsa-505447",
