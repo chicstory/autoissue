@@ -81,6 +81,171 @@
     "source_url": "https://www.car.go.kr/ri/stat/list.do"
   },
   {
+    "id": "cargokr-se-4918",
+    "date": "2026-12-15",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[현대] 아반떼 N - 엔진제어장치(ECU) 관련 무상수리",
+    "vehicles": [
+      "아반떼 N"
+    ],
+    "powertrain_tags": [
+      "엔진 및 연료 공급계통",
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: 아반떼 N | 주요 조치: 엔진제어장치(ECU) 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "엔진제어장치(ECU) 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "cargokr-se-4917",
+    "date": "2026-12-15",
+    "brand_id": "vw_audi",
+    "brand_name": "폭스바겐 · 아우디",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[아우디] A7 55 TFSI e qu. Premium - 고전압배터리 컨트롤유닛 소프트웨어 관련 무상수리",
+    "vehicles": [
+      "A7 55 TFSI e qu. Premium"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어",
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/volkswagen_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: A7 55 TFSI e qu. Premium | 주요 조치: 고전압배터리 컨트롤유닛 소프트웨어 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "고전압배터리 컨트롤유닛 소프트웨어 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "cargokr-se-4916",
+    "date": "2026-12-15",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[기아] K5 1.6T - 엔진 제어장치(ECU) 관련 무상수리",
+    "vehicles": [
+      "K5 1.6T"
+    ],
+    "powertrain_tags": [
+      "엔진 및 연료 공급계통",
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: K5 1.6T | 주요 조치: 엔진 제어장치(ECU) 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "엔진 제어장치(ECU) 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "cargokr-se-4915",
+    "date": "2026-12-15",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "service",
+    "category_label": "🔧 무상수리·OTA",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 무상수리",
+    "title": "[기아] 카니발 등 2차종 - 전원 분배 제어장치(PDC) 관련 무상수리",
+    "vehicles": [
+      "카니발 등 2차종"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: 카니발 등 2차종 | 주요 조치: 전원 분배 제어장치(PDC) 관련 무상수리",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "전원 분배 제어장치(PDC) 관련 무상수리",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "nhtsa-577183",
+    "date": "2026-12-15",
+    "brand_id": "lucid",
+    "brand_name": "Lucid Motors",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Nearly 28,000 Lucid Air Sedans Recalled Over Airbag Deployment Problem - Motor1.com",
+    "vehicles": [
+      "Lucid"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xa1V5SHpiUFNaRl9Ob29LLUFRYmVTaE5OcDRoaU5EQi1USXV4WXBCZ3hoNVlUUXlfX3VXalZjTXhleUJOSTBhcHhUdVZuMUVPeW9ZWGtNRzd6R0F1bGZCRVRyQWlMZW4za2xreWNrUjhjOEQ2OW1rbg?oc=5"
+  },
+  {
+    "id": "nhtsa-729952",
+    "date": "2026-12-15",
+    "brand_id": "lucid",
+    "brand_name": "Lucid Motors",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Lucid Recalls 27,826 Air Sedans For Airbag Issue, But It's Not An Inflator Problem - CarBuzz",
+    "vehicles": [
+      "Lucid"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SR1NoVEl6U2JSQUNJcmx6aFpnNS1iallnenlnVHJyTFhDdDN2a2p6cXlxTVhEWXZTakpfcHJTTzViR2xVZHp1eGVKdF83T3hRSEUwUUdFYXpJNHBocE14TV91SVcyWjVBcjJBMndjTTFLM3c?oc=5"
+  },
+  {
     "id": "nhtsa-826298",
     "date": "2026-12-14",
     "brand_id": "lucid",
@@ -106,6 +271,168 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJcFdXbHhfeDRIOVlKWGp3MG51b1NmZldCMkZlVkp0NUhVLXBHdFFTVjBUZVFNYnc2YUNlQlNnaHhYUExJTFFyTDZpLUhJR0lJTUxtVl9HMVNhRTN0NlljR1d5QVlvV051b1E?oc=5"
+  },
+  {
+    "id": "nhtsa-602179",
+    "date": "2026-12-14",
+    "brand_id": "mercedes",
+    "brand_name": "메르세데스-벤츠",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Mercedes-Benz recalls 145 electric CLA sedans whose steering columns may not perform properly in a crash - NewsBreak: Local News & Alerts",
+    "vehicles": [
+      "메르세데스-벤츠"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/mercedes_benz_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQ093UDJmRlBsbG02Z0dJdC0tWS03SkZnRUxNV0FYSEZsczM3UTNOTFl3RlpVdFU0emdKSndMa0J3cUhHQU1PT3VwRzdBcDF2ZHRjd0tHMDNHdnJGcXVrLWFnY3lkS3oxYnh1YTFkZGtDREl1ZENDVFNUNzN2TDdzSmxMMkE4ZFBTRENqUm03VGw3U3Jtd01qVGxBUzlNc0J0SWhtQXVWZ3VtX214Ti1DWUdBS1V4dlU5ay1xd3J6QWNXMFREUTIzd0xYN2JMX0pKYVBYUHEycEppRm1LV0ZBRHd4WVhfX2FBS2VJTUJQb3Q1N0lHd0l6a2F4MGhZZw?oc=5"
+  },
+  {
+    "id": "nhtsa-264743",
+    "date": "2026-12-14",
+    "brand_id": "mercedes",
+    "brand_name": "메르세데스-벤츠",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Vehicle Recalls Affect Mitsubishi Fuso, Lamborghini, Mercedes-Benz and Fiat - Franklin County Free Press",
+    "vehicles": [
+      "메르세데스-벤츠"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/mercedes_benz_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb29XQXNGNGNxQ2FhQjRzYkFXaTZXdVlnUFUtOHowdnRRbWRUMWRyaFpIZ1VTTDd4MEZGT2lvR2taTlNwalhERWhzM1NuVzg0U29wSTV0WE1HNG51SFhVMGxuT05TRkVJXzhCMGFkZnhJN0pHYjQ1Z1JlM3pjVm02bkxhbHhkX0YzaGF5NldLdVF1VHFudHpXb3FBVnh2bDZZd3c?oc=5"
+  },
+  {
+    "id": "nhtsa-914510",
+    "date": "2026-12-14",
+    "brand_id": "lucid",
+    "brand_name": "Lucid Motors",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Lucid recalls over 27,000 vehicles for air bag issue, NHTSA says - LiveNOW from FOX",
+    "vehicles": [
+      "Lucid"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SYnlKdFlyd2UzeDZOa2daVUtMMHRLUHY2YnNUVE1TWGEyMmNNbmhGREstYnlIbFR2ZTk4VU9ILUw4dFpnbDZodG9COGRGS3lGbDFBb2tYYXplaFljcHZsajNtTHJHNkVyZmNkSjJKdzfSAXZBVV95cUxOalVjUVVfOHJYOWVfWk9ENVRHa3NSWng3VTYxNlZaRFZJeURVcW1BUXFsZDR0Q0tENFdJMHMzTFJ1WTI5a3dqUThtZjlZRm12b3djekUycGluLS1za3dIYW5vQ3otSVV5YUE0WVVTQnhrODdJSFp3?oc=5"
+  },
+  {
+    "id": "nhtsa-23809",
+    "date": "2026-12-14",
+    "brand_id": "lucid",
+    "brand_name": "Lucid Motors",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Lucid recalls nearly 28,000 electric vehicles over air bag issue - KTLA",
+    "vehicles": [
+      "Lucid"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVmVoRXA4UEduelJITlE5UU9Hd1EwNFRwNEd1Y1F1UHdCSFR4MmliRXpuUUNVY01XVTNudGF1aFFTZHo3Ql9Nd0hxQ2tBMkZmT2dSYXpkNW5DMEVPZU1LMlhlU1VGcGpXczlLWEd6TGt4Wjk0LTRkUlJ3R0d6X096SkxNRG8tWmxWT2pyWjBnb9IBlAFBVV95cUxON1Zab2hJNFJwT0RnZHNwY2Z0YXI4ZEJtSDJ0TzhpU0Y4bmpUUDNkMjhpVU1WWkYyc0RyU2FHMUw0QlZUSnF4VG5qTjFmbjJzWEhINTZVNlVsR3lhM2NheFg4QjNwelNDb0k1VFhzOUllSWlaNGloODNmNTA2YlBHREx1ZjZ1QkRXSlhUZTRBLU9qMzM3?oc=5"
+  },
+  {
+    "id": "nhtsa-362887",
+    "date": "2026-12-14",
+    "brand_id": "lucid",
+    "brand_name": "Lucid Motors",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Lucid Recalls 27,826 Air EVs Over Passenger Airbag Defect - The EV Report",
+    "vehicles": [
+      "Lucid"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85d2FTc2xieG1yTnhGai1UdTFrVVpEc2djZ3FfMXB2U1hIT3JKWFpBYjEyVlZKd3dDWFZIaFg2XzRiQ3JPVTlZb1hjNmw3ajRuRTBKeWhRMFpFM3Q0aVdmbkp4UVJrdVZLeEp1dkUzZTNJUQ?oc=5"
+  },
+  {
+    "id": "nhtsa-542429",
+    "date": "2026-12-14",
+    "brand_id": "lucid",
+    "brand_name": "Lucid Motors",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Lucid recalls nearly 28,000 vehicles. See affected models - USA Today",
+    "vehicles": [
+      "Lucid"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdHNIQ2dBNFRIZGh3c1prVS1BclgwSXI0anhUTWtCVkdMcm1McTdxT3BKSS0wUU0yUXlRa3lSUU9TaUZpNUhrUUJGNFJpMW02WDkwdWFuZUVSOXgzdHc0ZDNTTkMzU0VKWEhuZlZJTlN4a0V0ZEhLMDVBV0VLanNQMU96UWZ6SmxPNTJ0M3Bja1RMY1ZPYnVhLVBwV2hqbnh2RkE?oc=5"
   },
   {
     "id": "nhtsa-721841",
@@ -1728,6 +2055,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGdoQlZvYWhmZ0F0OXlTc1czUFpJeVRzX21nM2h3azhoTTA0NVgyb3BMTnZsWXJQengtbVJMRXE2aTdKd1VJUFp3NDdHQWZjbmQ3X3VZZTdaZUVSallaV0JyTkNzakhhVW9hdHRqVmlZNDBjSGZjdmtJNVp6WUFUNG9HNWRyeHN1MS0wY0xOanhRWHlDWFI4aXRoYw?oc=5"
   },
   {
+    "id": "kr-564737",
+    "date": "2026-12-04",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "일산화탄소 중독으로 2명 사망…포드, 차량 70만대 리콜 - 한국경제",
+    "vehicles": [
+      "포드"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "일산화탄소 중독으로 2명 사망…포드, 차량 70만대 리콜 - 한국경제 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tWHFLXzlGYk9ybnViWGNKaXFBRmgyNkJ6VGtWZFJMUTlPa0pKN2t1X01aYWpzLW1oR2c0RWdKaHNvYUVnOTJoLTYtN2M4YkhyaWd6dHdYVDJ1UQ?oc=5"
+  },
+  {
     "id": "cargokr-se-4907",
     "date": "2026-12-03",
     "brand_id": "hyundai_kia",
@@ -3053,6 +3407,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFJ1ZmFKWWNvRlZieDZXOVBGcjNJN1B3V25LeUE3WktLMHlsT3N6clJveXRCT0JZdnBKa0YwM0lva0p0V0VORmdlMnFEY2VNVGpPZ2FTVjljbGpkaVlibkxncUJkVjl5R2RUTlJSaGZjU0gwWXNUZ3R1N2xOdnJxcTFJc2xOME0?oc=5"
   },
   {
+    "id": "nhtsa-608791",
+    "date": "2026-11-28",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Honda recalls over 800,000 vehicles amid findings that airbags could rupture in high humidity - Yahoo Autos",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZm5pOEFKSVRaWnNjQjY2cTFaSGJlTkN5blo1QTFMaW80R3JaSi12eXhnUlVTNkJlYXZwTUZ3TkxVbnlncWZNVS1xMGE1eU8zRDNGeFNMZXpoeDBZMDNLQXRhYk5Xd0xiaG9pakNYTk05NlA3bVZhbW1PVzh1cUJyeXZ0YUNKcUR3QllYd0Q2cFEwcGJ1WEp0Nw?oc=5"
+  },
+  {
     "id": "cargokr-re-6444",
     "date": "2026-11-27",
     "brand_id": "gm_chevy",
@@ -4326,6 +4707,87 @@
     "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2RoYmdxWTJFMEJDUWFfRElsRXNkRkpoZHoxTlZwNWxfamxBd0p3ZVFWOUt6ZDhmYzM0TEVBdGcwTThnTURqY25TVlR3YTFxTG80QkR5d3Y5NG5TYllwYk83NGljOHVLZDRWOGJ2YUhuM25JNlp6TkJkR195UGd3MENGNXlLWDNQZUtJYWxVY2x0SlAwZ2VuWlV6Q3Flc2hJMnV3MXhwQnBkWWdfX0lxSERsUl8wTGJ3aXpkY3F5dGYzREE4a21ZZw?oc=5"
   },
   {
+    "id": "nhtsa-305368",
+    "date": "2026-11-19",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Toyota and Lexus Recall More Cars to Replace Takata Airbags - Consumer Reports",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR091dDhpcW1OVVZ0NFhFdDBrLVZ0d0JQU1lGU1N1MWItZkVuNktQd2dCMGEyNkxMN2k2elVtSExVQ0Nucl95a29pNkJyU1YzSXVCbkY5OHVTR3NGeC1JZ0l0Y0RPNXpIZUR0VDdJT2l6aVZnem5pYlRfUVA5LTljblhJWTlISUU4Qm1UaXNWeVFvaWc3UHl4bzR1Vjg4YXEwVnQxZU92cExPZ1ZjT0g4OWM1cTgzVnpZd01QZ2lVYlpWLU5OejBCcw?oc=5"
+  },
+  {
+    "id": "nhtsa-92029",
+    "date": "2026-11-19",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] 314,000-Plus Toyota, Lexus Vehicles Recalled for Exploding Takata Airbags - Cars.com",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb0RUdUNSbUlRYjBuWnNsTHJrR194MHVUUmwzNkNZamFjYVM1M0Q1M2syWTZzT1N6cmJSaEs0TGl1R2Rac2UzaEV2OVFZZ0NOSVpGM3BTTnFKYWNvcngwdlN5RGZEbEVuX2JkMk9uS2pJNlRteTJIRVdCTFlTeWJGNDZZb1QzTVBYbVVBemxkbXFjdUtiZzdoQU1tODhsSmZESG9Na0k4eEJBS1ZDOEE?oc=5"
+  },
+  {
+    "id": "nhtsa-802934",
+    "date": "2026-11-19",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Toyota is recalling over 300,000 vehicles. See affected models - USA Today",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd0E5cnNuOTdpWkVTQzVMNi05T2RyQzZkeVpTd1dHWmhNbDNCdEV1NF8wVWplSUoxcjFUeTI4ZXJlTFM1emVuQi1DOEM2bHVVS1JybHZ3dVNNQ3B0aU5qVHJBbVZqSTBLMXRxR2Q5Q0UyNlFadF9zQ3hqMkozd2JzWE4xVWZsZm9lM21pNkk0YTVvNTdPazFodlVVSXM4QXA3eHZJTUZhNA?oc=5"
+  },
+  {
     "id": "kr-5770",
     "date": "2026-11-18",
     "brand_id": "hyundai_kia",
@@ -5001,6 +5463,60 @@
     },
     "source_name": "국내 주요 언론 & 국토교통부 보도",
     "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tdTdJeTV1VzZJWERBQjM2S0VSNnBMXy1jS2FXVGtSU1FzQ1JyMFpfTWNTZExSOFFXZm0xUDVidUxQY21ONV81VDlhWE8xdVl1azYzX1NCX2Jsb1lJNVE?oc=5"
+  },
+  {
+    "id": "nhtsa-190156",
+    "date": "2026-11-16",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] BMW recalls nearly 721,000 vehicles, urges owners to park outside - ConsumerAffairs",
+    "vehicles": [
+      "BMW"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdVowNkZMWWR1TlFUNjRrOTZDdkFISVB6alJvN2VuZF9VVFRhRlA3VFVhQTlOWDRNaV9KZ05TTnpydUpGVGd4bTdxZFFYSFctSzdMdUZ2emxRRkdpbXVjbnBqUE82ZGl5UHpaMjA4MHdUaDRNTjBZZHY1UjIwVVFaYklIdmtYclk0UDNrZ3lpcTVUSVdGaFZIZkJORlhoSHQzTmdKUkVHNGN1YmlmT2NTWm5B?oc=5"
+  },
+  {
+    "id": "nhtsa-10497",
+    "date": "2026-11-16",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Do you drive a BMW? See if your car is subject to an urgent recall over fire risk. - Newsday",
+    "vehicles": [
+      "BMW"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JeUwyM0JtS20zZVE2dFQwOWNkbG1rV29pME1qZzdaMkw3bmwwNWhmMjJBeDcyajZibWtPbEhWeWZWX3dfQXFJeTM4V01JTEFtNHlyNGp6bnd6QUlBMU1VRHZMeVBrQnBKTzdhYzJiRWk5R0xFWnpvbk1B?oc=5"
   },
   {
     "id": "nhtsa-505447",
