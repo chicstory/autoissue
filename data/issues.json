@@ -108,6 +108,60 @@
     "source_url": "https://www.car.go.kr/ri/stat/list.do"
   },
   {
+    "id": "nhtsa-804381",
+    "date": "2026-12-19",
+    "brand_id": "gm_chevy",
+    "brand_name": "GM · 쉐보레",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Ford recalls 343,000 Mustangs over defect that could send dashboard fragments flying - Fox Business",
+    "vehicles": [
+      "GM"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/chevrolet_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWhCOEE5ckdIallsak04ZnBMTzd4UkM5cENTdWVQdGRvY24wZ1BGOUdXUDNlT1F1R0tpeHZQQVo0NHBJaWV2VlM2dVdtQUlnRkNKeGVaSVBLU0VpNi1aYVllZklYY0ZJOEp6OEFUQ29Fay1VR2l3TWlfQzllUmFqVy1zdS1nU3RhaU96bEZvOU1iRER2cXNySTMtc085SkJTZlVVSWNZZGVGbUpUV0U1TGh0WUt6NDg?oc=5"
+  },
+  {
+    "id": "nhtsa-46622",
+    "date": "2026-12-19",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Jaguar I-PACE Recall Makes the 90% Battery Cap Permanent in the UK - EVXL.co",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGlVY283cDZIVDRJUnIyYVBucVZMazFFOVIxQUsyU01JRG4zZmVWc05ia0JLNDBJSGw5QVlrR2lMWjY2SGVmeUt3VXBISlNhMExmUjB2VFhtOTVvMTFuMXFucFBNOGxmc29ieXZuM19WSEg4ZnN3aFd3RzBBelF6Vy1NSW54UzVIY2dXaw?oc=5"
+  },
+  {
     "id": "cargokr-re-6575",
     "date": "2026-12-18",
     "brand_id": "bmw_mini",
@@ -604,6 +658,33 @@
     "origin": "global_nhtsa",
     "origin_label": "해외 선제 공고 (NHTSA 🌐)",
     "title": "[해외 선제공고] Toyota Recalls 122K Hybrid Tundra and Sequoia Models over Issue That Could Cause Engine Failure - Car and Driver",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWZvZEFwd1VoU0lnLUtEV29FODdyZWN5V2lfNl85SVVQSGhNQUI5WDNRSFNqZ0ZycU1QY3UwMkF1anAyaGhEMnU2bl9VZjk5YUNqMXRjZk9FTFcydEcwSV90RVBWQXNIdDNja2FvVmdYQWRWbm1tSFc5YXdhQUtfY0ZzQWlrUHBPRjVuVkdGbXN2Zjg2TFRfVnVn?oc=5"
+  },
+  {
+    "id": "nhtsa-389979",
+    "date": "2026-12-16",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Toyota Recalls 122K Hybrid Tundra and Sequoia Models over Engine Debris - Car and Driver",
     "vehicles": [
       "토요타"
     ],
@@ -1867,6 +1948,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVndySUlZbFNEV0JLQWo2R2doZmJqTHdac1JLOUNkbGhla0txcHBta3p6blFWdVBzYmFhTThWNHhFdTNMTGVNQkRlYmJpZUUyb00tRUFNYTM5UEhrNmRXX2NxTUpnSjU2Q3ltaWR6dUVIYXlydW5iMEVrSGF5UkxCVjgyRXJubkZzUmtsX2RYZnFidC04eXJBc2YwS0RRZFZM?oc=5"
   },
   {
+    "id": "kr-47140",
+    "date": "2026-12-09",
+    "brand_id": "byd",
+    "brand_name": "BYD (비야디)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "GS글로벌, 중국 BYD 전기버스 673대 리콜 - 데이터포커스",
+    "vehicles": [
+      "BYD"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "GS글로벌, 중국 BYD 전기버스 673대 리콜 - 데이터포커스 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KenBFYVlfV29PZk9mQk5teXFYMzV5YXRMdmZMWjF6Q195eFItaFBKUFVGME50NmIwOXpVa0U4S3Bab0FNU29hQzFtWmdrNG9OOHVUcjl5VWJRWTlQLVFuT2hsOXJpNVZ2bzYyOA?oc=5"
+  },
+  {
     "id": "cargokr-re-6557",
     "date": "2026-12-08",
     "brand_id": "byd",
@@ -2810,6 +2918,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObDhnWU5OdWdtV2gzUzlFUW5KYXhKMF95dm9OMEp6RndwWVJfcmNQTmtrSF9MeXp5TlZKU1lieDl3WENlT2xRY2N1Y3NUOG9yNmZTUFpSU0tEaXgxU1JvVG8yQVFqbWpmQ0hyZ2t3R1JyUGQ0ZFBYcDJ0OTlEdm5PSnBIMURYZGsxV2c?oc=5"
+  },
+  {
+    "id": "nhtsa-70996",
+    "date": "2026-12-04",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "industry",
+    "category_label": "📰 업계·테크 이슈",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Feds Investigate Possible Brake Defect in Over 260,000 Jeep Grand Cherokees - AOL.co.uk",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXZYS2RlTnE4Q0QzSUV2c3FvUllKaGFCZmFjQWhPeDRDWnV5a0d5NWt6UHVnX1cxUExRa3p3V3BFSDFlb25KRW9pZTFVb0huaGxiN1FVR0l6MXJYV25nZkp4dm5fVHJBSld0d3ZPankxanh1bW8yZklsTV8wbTV2Qk9DZy1ZVDJiczNYUQ?oc=5"
   },
   {
     "id": "cargokr-se-4907",
@@ -4948,6 +5083,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb1gxa2g1ZjF4YkxXeWJVNldJaGtuZjJrY0JxSXNMOHg5NHk3anUxeVdFRC1EX2w2TjI4ZDVXejl3NktBWVYzVFVRcmNMVjkydTVfZi1rTTRKOUNmZXFtMC1yUktna0FUTkI5Vk1yUDFuZ1BybWc4MURlbmRSR2RSbktmYzMwZXRwQ1NMZ3cweW1JaC00T1N1ZVFUbWl2SHPSAa8BQVVfeXFMTzNMNDhfajY4cEpEUjhmRG1TNVhScFp4dHJ3VHlqd0pXNEdXb3p5TXJQZVNTVzYya0lVZzJvRXlyYzdJcDBvQ0xPT2l6Tk52LUM4eTBjdmh3VGpiUFNTZzhyRXhXaWd0UktGMUxkUk9fWVVkekxYWXdwOGNrRk5TWlhic3FqcWZDZzl3UFJtbkZYWnQzMDNaclV4c2ExX3NpUVBkZlRYYWU1alFnanlDbw?oc=5"
+  },
+  {
+    "id": "nhtsa-119095",
+    "date": "2026-11-23",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Toyota recalls more than 314,000 vehicles over potentially deadly airbag defect - ConsumerAffairs",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdjFKUXVjclNiM29jYVR0alo1bHlkTTZTdEYzbTdEeFlBYzZudENrR3VWclpabURKU0UyVlFMaHBRbjk2d0dub3N3YTdqclJZb3BBMVN2NnphMEc0bGMzMHQ1STNXb1ViQ3BtLXI5UXJodlU2MUhNQnVUczlNTFlvOXV1ZHNhSW05S1RZZ2gyOF8tQmszVzc2VTBaZmxJeE45d2NTZW00TzQxZVh2Zk9lbGNkdmoyQmh4d21WeGJVU0RnaFhPNnc?oc=5"
   },
   {
     "id": "kr-763231",
