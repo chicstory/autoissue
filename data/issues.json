@@ -1,5 +1,32 @@
 [
   {
+    "id": "cargokr-re-6580",
+    "date": "2027-02-15",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[혼다] CIVIC 등 2차종 - 에어백 인플레이터 관련 리콜",
+    "vehicles": [
+      "CIVIC 등 2차종"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: CIVIC 등 2차종 | 주요 조치: 에어백 인플레이터 관련 리콜",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "에어백 인플레이터 관련 리콜",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
     "id": "cargokr-re-6563",
     "date": "2027-01-28",
     "brand_id": "toyota_lexus",
@@ -81,6 +108,33 @@
     "source_url": "https://www.car.go.kr/ri/stat/list.do"
   },
   {
+    "id": "cargokr-re-6573",
+    "date": "2026-12-24",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[에프엘오토] Expedition - 전조등의 하향등 및 상향등의 발광 다이오드(LED) 칩 관련 리콜",
+    "vehicles": [
+      "Expedition"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: Expedition | 주요 조치: 전조등의 하향등 및 상향등의 발광 다이오드(LED) 칩 관련 리콜",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "전조등의 하향등 및 상향등의 발광 다이오드(LED) 칩 관련 리콜",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
     "id": "cargokr-re-6583",
     "date": "2026-12-22",
     "brand_id": "tesla_others",
@@ -102,6 +156,61 @@
       "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
       "production_period": "세부 차종별 생산 기간 상이",
       "defect_cause": "인포테인먼트 시스템 관련 리콜",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
+    "id": "cargokr-re-6577",
+    "date": "2026-12-21",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[에프엘오토] Mustang - 안전벨트 앵커 프리텐셔너 관련 리콜",
+    "vehicles": [
+      "Mustang"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: Mustang | 주요 조치: 안전벨트 앵커 프리텐셔너 관련 리콜",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "안전벨트 앵커 프리텐셔너 관련 리콜",
+      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
+    },
+    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
+    "source_url": "https://www.car.go.kr/ri/stat/list.do"
+  },
+  {
+    "id": "cargokr-re-6576",
+    "date": "2026-12-21",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국토부 공식 리콜",
+    "title": "[에프엘오토] Expedition 등 4차종 - 저압 연료펌프 관련 리콜",
+    "vehicles": [
+      "Expedition 등 4차종"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어",
+      "엔진 및 연료 공급계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: Expedition 등 4차종 | 주요 조치: 저압 연료펌프 관련 리콜",
+    "details": {
+      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
+      "production_period": "세부 차종별 생산 기간 상이",
+      "defect_cause": "저압 연료펌프 관련 리콜",
       "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
     },
     "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
@@ -539,6 +648,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVjM5NjlvYVlyZWNFQWJNWElReTJHREt1RndTZk9UQVlnNlRyYXNSamhUN1JhS21xd1pyME5OQkJWeGVEblFCYi1oUFhCUkZZbGRQY0hmdVI4UVJVX2ZrQzQzOWVBSW5HUEVZSUk1X294dWNwVG5ja2laMHFwOUZyTFpvVFhGT0gwaS1zZ2hub3dna21tcmVMOG1MVjIwQdIBowFBVV95cUxNcHhjWWMyZThLUXRFWUVVRlJsLS16ZTJwNGtpVTdkZHVURVlLSGozbHNSNHU1SVBjSHBVR1cxZURYQ2U4OU9MZ3ZnMmc1QXdpNzFobzN1Z2F5WHNGb3Z6ajlOQTM3dFFDazFTNWl5NWhwZGh2cEJ0UVlOck1ubFRsOXhNZXdsT3BZUWxaQ2tkTDE2VkxqYk5teUNYMkdfaTc5VVVZ?oc=5"
+  },
+  {
+    "id": "nhtsa-515104",
+    "date": "2026-12-17",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Stellantis recalls about 88,000 US vehicles over brake booster, curtain air bag issues, NHTSA says - Reuters",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWWZDYzJzVm14T2hpRWI5NFVTMzBrUjl0UG5FcGZXNDdqUUVVbHJ4U3lGVUNzMEJRZ1Rjd3FzaFVQWnc2LWxBRXpiWkpONDluVmhxVzdKVmFvSGtfTS1UczcyWHl3TGFGaklXM1JYODB0Ul9NZHRzcHFPa2EzUFNFaUJDR29rSGtLazU0Z01nMWtveFlaZWVlaDM4VlJPNkJpNUNrNnBaWjFkR1lKc3JIZXVwVVVaajJhVTRYS09XNkRnMy1Vc2FPS0F3?oc=5"
   },
   {
     "id": "kr-179421",
@@ -3946,6 +4082,33 @@
     },
     "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
     "source_url": "https://www.car.go.kr/ri/grts/list.do"
+  },
+  {
+    "id": "nhtsa-76327",
+    "date": "2026-12-01",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Jeep Compass Recall Covers 81,541 Over Tire Speed Risk - Autoguide.com",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "전기차 고전압·배터리 제어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQclBfdUkwSC00bWNCRnNQdVhWLVp5T09QWV9TX3VMZS01dHhLT2pNdjVoR2VTR0dfNXY4cUxJZ1VPN2ZJNTVFTno5ak5qLTFoUVFORkhIdmk2NnRlN0Z2b2dCdlhWdXRFaXBsZktSN05wb1piREZyZWt3eGhSTDZZVU1fVW45cU80Z2V5M0xkdUF6NlFkUXF6VkJ0TmxndV9sUndqeEJpZzFYVkgtc1gxSG1xUQ?oc=5"
   },
   {
     "id": "cargokr-re-6551",
