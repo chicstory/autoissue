@@ -189,6 +189,33 @@
     "source_url": "https://www.car.go.kr/ri/stat/list.do"
   },
   {
+    "id": "kr-842702",
+    "date": "2026-12-25",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "tech_ev",
+    "category_label": "⚡ 전기차·배터리",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "전기차 앞세운 기아, 유럽서 현대차 추월…현대차는 내년 반격 - 녹색경제신문",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "전기차 앞세운 기아, 유럽서 현대차 추월…현대차는 내년 반격 - 녹색경제신문 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oU3hjV2dzS0hzTlZWOGFqY182d2R0eEtlM1I0NXltTE82N1B6Y1did3FUUk9BYWgwNU1RTHFGV3RMWnc2eHFWaURGTlhfWFk0aTB3bHNET1VLRUxiV0RWdG1FdGhOZmZ2?oc=5"
+  },
+  {
     "id": "cargokr-re-6573",
     "date": "2026-12-24",
     "brand_id": "ford_lincoln",
@@ -270,6 +297,60 @@
     "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hSTl3b0RKWFhEQXlEbUdmUDZldzBtaTlYS0Q5c0xaN2FiRWRwdkhIQWIxWkViMHYxRDlKaHVicjVadTh3WnFjMmM2SzVaT1RDcUlQY2l4a2tkZw?oc=5"
   },
   {
+    "id": "kr-391806",
+    "date": "2026-12-24",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "newcar",
+    "category_label": "🚗 신차·출시",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "美 신차 판매 증가분 70%가 하이브리드…현대차·기아 웃는다 - 파이낸셜뉴스",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "美 신차 판매 증가분 70%가 하이브리드…현대차·기아 웃는다 - 파이낸셜뉴스 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOaDQ5M1RLZlJBNFlCaEhEeHFaZS1kX3ZEZThYWVV3OWJPSlZXQ0M0VXJCMVpTS0FLTW1oLUE5Q2RXV1EtUEdwR2twQm5PN0VIWHF6bk0tRFN2QQ?oc=5"
+  },
+  {
+    "id": "nhtsa-299485",
+    "date": "2026-12-24",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Kia Recall 2026: List by Model, Year and Code - Digital Boom",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OSzJMZTA2MDlvX0djSXhVck9BZHdpS2t4SFU1cC1SVXN0NlNRMFlQNmdTUWUyMUNjRWxJcF84Z1dGS3VTdGVia3VRbVY4a0VndXNzQXMyQy1fT1ot?oc=5"
+  },
+  {
     "id": "kr-24510",
     "date": "2026-12-23",
     "brand_id": "byd",
@@ -322,6 +403,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc2V1Y0FVRXcyYnpWTk83MXJINmVnc3NCcE9nYVN1ZHhxSXgwSE1IaGs2U2x1eEs4eU5qVHg3TTRmSFNaSVhtUUdFaVAzVEREbmtadjdrLXVuMUlwUGlWVnBER01rbElRRkYyeG5wOV95LTJVOFk2WjNpM09lbzdiTzJiY1ZYOXU3UW1BNDJxemJBUXhjQW5EYUQ4SDlYRjFuaUxFVUw2a0ZmN1JqYXZSSTVhdkhBY3p3QnotSzFWV2JwR1Y4Nkhxcm00bw?oc=5"
+  },
+  {
+    "id": "kr-290362",
+    "date": "2026-12-23",
+    "brand_id": "bmw_mini",
+    "brand_name": "BMW · MINI",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "“한국서 신고했는데 미국서 10만 대 리콜” 미니(MINI), 계기판 결함 논란 - 더드라이브",
+    "vehicles": [
+      "BMW"
+    ],
+    "powertrain_tags": [
+      "구동계·동력전달계 (Drivetrain)"
+    ],
+    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
+    "summary": "“한국서 신고했는데 미국서 10만 대 리콜” 미니(MINI), 계기판 결함 논란 - 더드라이브 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05aHVJV0phWU1ma29UQlQtRW5pUWE3bjR4bXVoZ2JsMk5QVlRTSFRDcEpfMzQtMnE0M0RFeUc2MDJ1UERYWWdfU1l1SkhBX2M3ZXMzNnUxNVlZZkFMYjh4bW90ekRqR3hYc3d1VkNyQ1DSAWtBVV95cUxPcG9nSEtWTHhLVEJ5X3E3LTdvaUtZaExxRmdka2VsRzNWSGFmLTVnNW54Q1hBcUpRLWhzdjFlTmM3ZDFkc0ZCTkRVcHZDNEJ3NTVZSVVJZnNieWZENDhIbTVZVkVtcU9EaFlEUQ?oc=5"
   },
   {
     "id": "cargokr-re-6583",
@@ -4408,6 +4516,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yU09lbzVDVzJid0pxei10bHlwMUdWYW5JVlJMY29tazNVY09RZk5PX21Nd0NCWjhybUZ1SGdaaVBtZ2hvWGN3TU90SFZmVTFTeXhmVFdKeGFIYXlnVkVsSlBidkJWay1L?oc=5"
   },
   {
+    "id": "nhtsa-638318",
+    "date": "2026-12-02",
+    "brand_id": "ford_lincoln",
+    "brand_name": "포드 · 링컨",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Ford recalls over 704,000 SUVs in US over carbon monoxide leak risk - Anadolu Ajansı",
+    "vehicles": [
+      "포드"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/ford_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHZJcHpwR2p1aXpaUGRQc0duNGVDWjRLM0FsRjd3RnFfVGZuSGZrMWFDdE4zWDl0ZDF5SlBranlRQWkwdEJGdWFwZkZkSWtUTDd0eU9DbmhKSXY3VXBFWWVuVndjMThhemcxMUtwRkhpc0tZWGFKaUFMVEtMMVZXX1JjXzJ1REhlYndzLXdUMnQ3TWF0SzY2b3FGZVZqTVpaNzhGZTlzRFJya0RU?oc=5"
+  },
+  {
     "id": "cargokr-re-6552",
     "date": "2026-12-01",
     "brand_id": "bmw_mini",
@@ -5379,6 +5514,33 @@
     },
     "source_name": "국내 주요 언론 & 국토교통부 보도",
     "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xdS1DT1NSQnZwOHhaR1pwZUM5S2RIUHBZcXV4SUQtMFd2ZU5rR0dPNEFoMmVUOHlqSHZCSktfYURIWlZKWjNpc0RjcXJIb0FkakgyZEFEc9IBU0FVX3lxTE1BcVl5dWQ3aWRtaEhEYzV4cUNsYXdDM1Nnc3pYelhOZTJ4VnhIbHdzYy1ycU81VmwtblFGdmlNNnpWWUZPN2RmcWpNM2NMQjEzNG1R?oc=5"
+  },
+  {
+    "id": "nhtsa-735277",
+    "date": "2026-11-27",
+    "brand_id": "toyota_lexus",
+    "brand_name": "토요타 · 렉서스",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Toyota recalls 314K vehicles over Takata airbag inflator risk - Top Class Actions",
+    "vehicles": [
+      "토요타"
+    ],
+    "powertrain_tags": [
+      "전장·전자제어·소프트웨어"
+    ],
+    "engine_link": "https://thapathlab.com/engines/toyota_engine_table.html",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaksyUXZUR0dzdFMwZVZ3LXcyZWZtRVFhcEtrTl9taDVqZWpVaUdxeVUtN2dxNmJ2NUxSczhIQ1NkSzdEd0FsUFNsVThDZU83SGJKQWJUVnJVWGl3cmpleFZ6cXhFaVVoX2IzOWJ1NVdacGE2MG83S090UVpKcEZENnkzbHRiZzBxOFpkeFN6S0tWRkh1a3p5eElOQWhLNnpUVWdhSTlkcTc5SmtxM2h6b1R4LThvb3RLNEJWRzl6MHI?oc=5"
   },
   {
     "id": "cargokr-se-4894",
@@ -21501,167 +21663,5 @@
     },
     "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
     "source_url": "https://www.car.go.kr/ri/grts/list.do"
-  },
-  {
-    "id": "cargokr-se-4744",
-    "date": "2026-08-07",
-    "brand_id": "vw_audi",
-    "brand_name": "폭스바겐 · 아우디",
-    "category": "service",
-    "category_label": "🔧 무상수리·OTA",
-    "origin": "domestic",
-    "origin_label": "국토부 공식 무상수리",
-    "title": "[아우디] Q5 40 TDI qu. 등 6차종 - 통합소프트웨어 관련 무상수리",
-    "vehicles": [
-      "Q5 40 TDI qu. 등 6차종"
-    ],
-    "powertrain_tags": [
-      "전장·전자제어·소프트웨어"
-    ],
-    "engine_link": "https://thapathlab.com/engines/volkswagen_engine_table.html",
-    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: Q5 40 TDI qu. 등 6차종 | 주요 조치: 통합소프트웨어 관련 무상수리",
-    "details": {
-      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
-      "production_period": "세부 차종별 생산 기간 상이",
-      "defect_cause": "통합소프트웨어 관련 무상수리",
-      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
-    },
-    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
-    "source_url": "https://www.car.go.kr/ri/grts/list.do"
-  },
-  {
-    "id": "kr-453750",
-    "date": "2026-08-06",
-    "brand_id": "hyundai_kia",
-    "brand_name": "현대·기아 (제네시스)",
-    "category": "recall",
-    "category_label": "🚨 리콜 공고",
-    "origin": "domestic",
-    "origin_label": "국내 공식 공고",
-    "title": "그랜저 하이브리드 14만1825대·카니발 9만9889대 등 51만여대 ‘리콜’ 실시 - 경향신문",
-    "vehicles": [
-      "그랜저 하이브리드 14만1825대·카니발 9만9889대 등 51만여대 ‘리콜’ 실시"
-    ],
-    "powertrain_tags": [
-      "주요 파워트레인"
-    ],
-    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
-    "summary": "그랜저 하이브리드 14만1825대·카니발 9만9889대 등 51만여대 ‘리콜’ 실시 - 경향신문 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
-    "details": {
-      "units_affected": "공고문 참조",
-      "production_period": "세부 차종별 상이",
-      "defect_cause": "공식 공고 사유 참조",
-      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
-    },
-    "source_name": "국내 주요 언론 & 국토교통부 보도",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KaU5YMktrZGVMeDdWUnFVc1pENnlIUzA5dXBSQlV6RXZTTWdPLWhCdWJ6TlhoVEFzOUVncHJ3ZlR6eDdabXZ2c0JONlN0VVcwczZwUGd3UDl4Z9IBX0FVX3lxTE14OE1VeTl3dEs0dG53X3Q1Qjg4R1ppaWNiUkZ2TXB0alN6cjdiSVgyLWk4UW85cExDWE5ETUtxVHlnUDUtZUpiQTV1ZUxocXlHUEhDMURyZnFoaDQ5VDRr?oc=5"
-  },
-  {
-    "id": "cargokr-se-4743",
-    "date": "2026-08-06",
-    "brand_id": "bmw_mini",
-    "brand_name": "BMW · MINI",
-    "category": "service",
-    "category_label": "🔧 무상수리·OTA",
-    "origin": "domestic",
-    "origin_label": "국토부 공식 무상수리",
-    "title": "[비엠더블유] BMW iX3 50 xDrive - 통신제어장치 관련 무상수리",
-    "vehicles": [
-      "BMW iX3 50 xDrive"
-    ],
-    "powertrain_tags": [
-      "파워트레인 및 주요 전장계통"
-    ],
-    "engine_link": "https://thapathlab.com/engines/bmw_engine_table.html",
-    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: BMW iX3 50 xDrive | 주요 조치: 통신제어장치 관련 무상수리",
-    "details": {
-      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
-      "production_period": "세부 차종별 생산 기간 상이",
-      "defect_cause": "통신제어장치 관련 무상수리",
-      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
-    },
-    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
-    "source_url": "https://www.car.go.kr/ri/grts/list.do"
-  },
-  {
-    "id": "cargokr-se-4742",
-    "date": "2026-08-06",
-    "brand_id": "hyundai_kia",
-    "brand_name": "현대·기아 (제네시스)",
-    "category": "service",
-    "category_label": "🔧 무상수리·OTA",
-    "origin": "domestic",
-    "origin_label": "국토부 공식 무상수리",
-    "title": "[현대] GV70 EV 등 2차종 - 차량제어장치시스템(VCU) 관련 무상수리",
-    "vehicles": [
-      "GV70 EV 등 2차종"
-    ],
-    "powertrain_tags": [
-      "파워트레인 및 주요 전장계통"
-    ],
-    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
-    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: GV70 EV 등 2차종 | 주요 조치: 차량제어장치시스템(VCU) 관련 무상수리",
-    "details": {
-      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
-      "production_period": "세부 차종별 생산 기간 상이",
-      "defect_cause": "차량제어장치시스템(VCU) 관련 무상수리",
-      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
-    },
-    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
-    "source_url": "https://www.car.go.kr/ri/grts/list.do"
-  },
-  {
-    "id": "cargokr-se-4741",
-    "date": "2026-08-05",
-    "brand_id": "vw_audi",
-    "brand_name": "폭스바겐 · 아우디",
-    "category": "service",
-    "category_label": "🔧 무상수리·OTA",
-    "origin": "domestic",
-    "origin_label": "국토부 공식 무상수리",
-    "title": "[아우디] e-tron GT - 고전압 히터 관련 무상수리",
-    "vehicles": [
-      "e-tron GT"
-    ],
-    "powertrain_tags": [
-      "전기차 고전압·배터리 제어"
-    ],
-    "engine_link": "https://thapathlab.com/engines/volkswagen_engine_table.html",
-    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: e-tron GT | 주요 조치: 고전압 히터 관련 무상수리",
-    "details": {
-      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
-      "production_period": "세부 차종별 생산 기간 상이",
-      "defect_cause": "고전압 히터 관련 무상수리",
-      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
-    },
-    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
-    "source_url": "https://www.car.go.kr/ri/grts/list.do"
-  },
-  {
-    "id": "cargokr-re-6338",
-    "date": "2026-08-04",
-    "brand_id": "tesla_others",
-    "brand_name": "테슬라 · 기타 수입차",
-    "category": "recall",
-    "category_label": "🚨 리콜 공고",
-    "origin": "domestic",
-    "origin_label": "국토부 공식 리콜",
-    "title": "[혼다] ODYSSEY - 후방 카메라 관련 리콜",
-    "vehicles": [
-      "ODYSSEY"
-    ],
-    "powertrain_tags": [
-      "전장·전자제어·소프트웨어"
-    ],
-    "engine_link": "https://thapathlab.com/engines/",
-    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: ODYSSEY | 주요 조치: 후방 카메라 관련 리콜",
-    "details": {
-      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
-      "production_period": "세부 차종별 생산 기간 상이",
-      "defect_cause": "후방 카메라 관련 리콜",
-      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
-    },
-    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
-    "source_url": "https://www.car.go.kr/ri/stat/list.do"
   }
 ]

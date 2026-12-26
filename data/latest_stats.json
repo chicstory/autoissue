@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-25 02:41",
+  "last_updated": "2026-12-26 02:30",
   "total_count": 800,
-  "recall_count": 508,
-  "newcar_count": 54,
-  "service_count": 167,
-  "global_count": 313,
+  "recall_count": 510,
+  "newcar_count": 55,
+  "service_count": 163,
+  "global_count": 316,
   "brands_count": 13,
   "ev_new_brands": [
     "byd",
