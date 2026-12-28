@@ -216,6 +216,33 @@
     "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NUxUTUtLRVFiS0VTNDhPWnpjdWFvVHhJakRndHdPTVdpNENGU3NINlRFUUhheC1abXJLTElIbWZPbUctX0N4Y0pXMHhkNVExcTFwNVY1Z08yQQ?oc=5"
   },
   {
+    "id": "kr-679259",
+    "date": "2026-12-27",
+    "brand_id": "hyundai_kia",
+    "brand_name": "현대·기아 (제네시스)",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "문짝 떨어질라...기아, 미국서 텔루라이드·K5 총 30만여 대 리콜 - 다나와 자동차",
+    "vehicles": [
+      "현대·기아"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
+    "summary": "문짝 떨어질라...기아, 미국서 텔루라이드·K5 총 30만여 대 리콜 - 다나와 자동차 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPYlYzZVNxZEc4Zjh2WjJmenFXVW9sSlpLYVE3TWdOTldFb2MwXzBSTU14OVJmUW9Kd3Z5Vk52WjVZSEpCSmNHTm5XamtmV2txWjJtNS1paS1ySWFucTNfVVRkMm9MS0piZzFfNmM3OEdzMlFDaWlJcThUWmpfU2d6Q0tnZlFhRWt0WTB6YTdEYWJUWkdiOVVWVzJ5dDJUQjRzZXdmelM1c1owZEVMU21mTV93a3BvYjVPdlNWR1lDRnFoN0I4UGpUaVFHcGZuOEVUZWF5MWt4UFctTUtlMHV6OTdJci02SnNjOEFOZHVQUHd0VXExTDhlR21GZUVEVGJLaVZNZHZ0SjFXSUZwQnhVY3doNS1DSl9PVFM1SGNR?oc=5"
+  },
+  {
     "id": "kr-472864",
     "date": "2026-12-26",
     "brand_id": "hyundai_kia",
@@ -295,6 +322,33 @@
     },
     "source_name": "국내 주요 언론 & 국토교통부 보도",
     "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTX1UzU1ZldHNTTkNtYlJ6LTBRUDNGRkRkWnNLN0pURGFEblVSZ1d1VS1xQTJvTWZqemMyeEw0dERoWHc2YkxUeE1EV19xUzJreENwQ1h4LTF2Ul9iRmQzUA?oc=5"
+  },
+  {
+    "id": "kr-431371",
+    "date": "2026-12-26",
+    "brand_id": "tesla_others",
+    "brand_name": "테슬라 · 기타 수입차",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "domestic",
+    "origin_label": "국내 공식 공고 & 언론",
+    "title": "'포르쉐 파나메라 화재 가능성' 국토부 4개 차종 1만 7163대 리콜 - 다나와 자동차",
+    "vehicles": [
+      "테슬라"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "'포르쉐 파나메라 화재 가능성' 국토부 4개 차종 1만 7163대 리콜 - 다나와 자동차 관련 최신 국내 공식 보도 및 공고 사항입니다. 상세 세부 내역은 원문 링크에서 확인하실 수 있습니다.",
+    "details": {
+      "units_affected": "공고문 참조",
+      "production_period": "세부 차종별 상이",
+      "defect_cause": "공식 공고 사유 참조",
+      "action_plan": "지정 공식 서비스센터 방문 또는 무상 조치"
+    },
+    "source_name": "국내 주요 언론 & 국토교통부 보도",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yM3loWFM1X3FDM3RQRXpDU0l3cHROQzZYbWctWUI5ZWd2Z3MxMkVsMU1qRUxzMnE4akl1dUF1bVV4eGdBcUJ1LVJvYkZDQjFEbEdBTUZGeDZONi0ycUE?oc=5"
   },
   {
     "id": "kr-842702",
@@ -511,6 +565,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVXFuenJSLTJKU1JTYnhhejd4X0dXTVFyT0FObTZ5ZU5BQ3VrbWdFODF3d1dVMlFyX0hFX1RnSHRoeHZOZnZlMXQzWkROQ0lWWGVDN3daQmlpb0x4VFRDRmhOanNDb213MTljN0xjUVpxYTFzdzZsRXEyVWRNTnp3ajZzeDBmbmZNT1B6NG1lSEdBQjN1YnpMLTJIWWl4YjR4ZDFBdzZocVhQVmVlWU9fcWZuWmtObWxxSnpjc21PV0ZHTV9YYXVfZUVoNzVoTUpWTEEyQllBWU01dHlzTzZFNkgxQ2JSTTJJUWN4c1ZpamZlZw?oc=5"
+  },
+  {
+    "id": "nhtsa-90447",
+    "date": "2026-12-24",
+    "brand_id": "rivian",
+    "brand_name": "Rivian",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Rivian Recall Reveals at Least 2,481 R2s Built by August 10 - Electric Vehicles",
+    "vehicles": [
+      "Rivian"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFdVRlJJRkJELXdNUXJCaEtvMnRYdXdHeVVaMmJlMnh4VmhnaTY0ZE0yVENsUlp6cVBqR1hlSWd5dkp2V3dERFVaWWFkWGtsNUVrMDV4RDVubHZCSTNrTlcxU0RoTGVSR2p1amlBLUVjQUk2ZjNEejUwNlNoUWhXUXV1eHFWbzMwWmFQT1hOYU1abFowc1pFYkhLYw?oc=5"
   },
   {
     "id": "kr-24510",
@@ -1866,6 +1947,33 @@
     },
     "source_name": "미국 NHTSA / Global Safety Agency",
     "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Da0szUFdmNEh0UnJ2TVQ0OEhsaEh1WWoxUVVJVl9LWlh0RkNhUW5oQ0FXQkRLZDlSV19tQnUybW5SVWxtUTdLV0VfYW1Hd1liM05ydWFKbWF3UGQ3T3JhNE1EY3JMNlZTWlFNQWFQZU9vX0JPajgtUw?oc=5"
+  },
+  {
+    "id": "nhtsa-380267",
+    "date": "2026-12-15",
+    "brand_id": "lucid",
+    "brand_name": "Lucid Motors",
+    "category": "recall",
+    "category_label": "🚨 리콜 공고",
+    "origin": "global_nhtsa",
+    "origin_label": "해외 선제 공고 (NHTSA 🌐)",
+    "title": "[해외 선제공고] Lucid Air Recall: 27,826 Cars, Passenger Airbag Fault - Digital Boom",
+    "vehicles": [
+      "Lucid"
+    ],
+    "powertrain_tags": [
+      "파워트레인 및 주요 전장계통"
+    ],
+    "engine_link": "https://thapathlab.com/engines/",
+    "summary": "미국 NHTSA 및 북미 안전 감독 당국에서 발표된 선제적 결함 조사 및 리콜 공고입니다. 국내 도입 여부는 순차 확인 중입니다.",
+    "details": {
+      "units_affected": "북미 대상 대수 확인 중",
+      "production_period": "글로벌 생산분 대상",
+      "defect_cause": "NHTSA 캠페인 조사 보고서 참조",
+      "action_plan": "북미 공식 딜러망 선제 점검 개시 (국내 미반영분 선제 대비 권장)"
+    },
+    "source_name": "미국 NHTSA / Global Safety Agency",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NWVdrTXVzaFlYaWc3RUFQVUtZSlIwcjltYUFzSENkaDFDeUNKbkhrSFljQzNvY3BsRm1HUlhhb1RiMURQZ3ZpN0YtajlrTFVZc0V4cGh0cUlzeFk?oc=5"
   },
   {
     "id": "nhtsa-826298",
@@ -21551,114 +21659,6 @@
       "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
       "production_period": "세부 차종별 생산 기간 상이",
       "defect_cause": "하이브리드 통합 제어장치(HPCU) 관련 무상수리",
-      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
-    },
-    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
-    "source_url": "https://www.car.go.kr/ri/grts/list.do"
-  },
-  {
-    "id": "cargokr-se-4749",
-    "date": "2026-08-13",
-    "brand_id": "renault",
-    "brand_name": "르노코리아",
-    "category": "service",
-    "category_label": "🔧 무상수리·OTA",
-    "origin": "domestic",
-    "origin_label": "국토부 공식 무상수리",
-    "title": "[르노] XM3 하이브리드 등 2차종 - 히터 코어 관련 무상수리",
-    "vehicles": [
-      "XM3 하이브리드 등 2차종"
-    ],
-    "powertrain_tags": [
-      "파워트레인 및 주요 전장계통"
-    ],
-    "engine_link": "https://thapathlab.com/engines/renault_engine_table.html",
-    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: XM3 하이브리드 등 2차종 | 주요 조치: 히터 코어 관련 무상수리",
-    "details": {
-      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
-      "production_period": "세부 차종별 생산 기간 상이",
-      "defect_cause": "히터 코어 관련 무상수리",
-      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
-    },
-    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
-    "source_url": "https://www.car.go.kr/ri/grts/list.do"
-  },
-  {
-    "id": "cargokr-re-6351",
-    "date": "2026-08-12",
-    "brand_id": "hyundai_kia",
-    "brand_name": "현대·기아 (제네시스)",
-    "category": "recall",
-    "category_label": "🚨 리콜 공고",
-    "origin": "domestic",
-    "origin_label": "국토부 공식 리콜",
-    "title": "[기아] K8 등 2차종 - 크로스오버 파이프 관련 리콜 중대리콜(화재위험)",
-    "vehicles": [
-      "K8 등 2차종"
-    ],
-    "powertrain_tags": [
-      "파워트레인 및 주요 전장계통"
-    ],
-    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
-    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: K8 등 2차종 | 주요 조치: 크로스오버 파이프 관련 리콜 중대리콜(화재위험)",
-    "details": {
-      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
-      "production_period": "세부 차종별 생산 기간 상이",
-      "defect_cause": "크로스오버 파이프 관련 리콜 중대리콜(화재위험)",
-      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
-    },
-    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
-    "source_url": "https://www.car.go.kr/ri/stat/list.do"
-  },
-  {
-    "id": "cargokr-re-6348",
-    "date": "2026-08-12",
-    "brand_id": "hyundai_kia",
-    "brand_name": "현대·기아 (제네시스)",
-    "category": "recall",
-    "category_label": "🚨 리콜 공고",
-    "origin": "domestic",
-    "origin_label": "국토부 공식 리콜",
-    "title": "[현대] 그랜저 등 5차종 - 크로스오버파이프 관련 리콜 중대리콜(화재위험)",
-    "vehicles": [
-      "그랜저 등 5차종"
-    ],
-    "powertrain_tags": [
-      "파워트레인 및 주요 전장계통"
-    ],
-    "engine_link": "https://thapathlab.com/engines/hyundai_kia_engine_table.html",
-    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: 그랜저 등 5차종 | 주요 조치: 크로스오버파이프 관련 리콜 중대리콜(화재위험)",
-    "details": {
-      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
-      "production_period": "세부 차종별 생산 기간 상이",
-      "defect_cause": "크로스오버파이프 관련 리콜 중대리콜(화재위험)",
-      "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
-    },
-    "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
-    "source_url": "https://www.car.go.kr/ri/stat/list.do"
-  },
-  {
-    "id": "cargokr-se-4748",
-    "date": "2026-08-12",
-    "brand_id": "vw_audi",
-    "brand_name": "폭스바겐 · 아우디",
-    "category": "service",
-    "category_label": "🔧 무상수리·OTA",
-    "origin": "domestic",
-    "origin_label": "국토부 공식 무상수리",
-    "title": "[아우디] A5 45 TFSI qu. - 통합소프트웨어 관련 무상수리",
-    "vehicles": [
-      "A5 45 TFSI qu."
-    ],
-    "powertrain_tags": [
-      "전장·전자제어·소프트웨어"
-    ],
-    "engine_link": "https://thapathlab.com/engines/volkswagen_engine_table.html",
-    "summary": "한국교통안전공단 자동차리콜센터(국토교통부) 공식 공고 사항입니다. 대상 차종: A5 45 TFSI qu. | 주요 조치: 통합소프트웨어 관련 무상수리",
-    "details": {
-      "units_affected": "공식 공고문 참조 (차대번호 조회 권장)",
-      "production_period": "세부 차종별 생산 기간 상이",
-      "defect_cause": "통합소프트웨어 관련 무상수리",
       "action_plan": "지정 공식 서비스센터 방문 점검 및 무상 부품 교환/소프트웨어 업데이트 조치"
     },
     "source_name": "한국교통안전공단 자동차리콜센터 (국토교통부 공식)",
